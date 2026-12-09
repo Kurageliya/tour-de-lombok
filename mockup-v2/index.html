@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tour de Lombok, pemandu wisata Lombok</title>
+    <meta name="theme-color" content="#f3ecdd">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+    <link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+<header class="kepala">
+    <div class="wadah kepala-isi">
+        <a class="merek" href="index.html">Tour de Lombok</a>
+        <nav class="menu" aria-label="Menu utama">
+            <a href="wisata.html">Wisata</a>
+            <a href="paket.html">Paket</a>
+            <a href="#"><span class="panjang">Makan dan oleh-oleh</span><span class="pendek">Oleh-oleh</span></a>
+            <a href="#">Kontak</a>
+        </nav>
+        <a class="ke-rencana" href="index.html#rencana">Rencanaku <b>0</b></a>
+        <a class="tombol" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>WhatsApp</a>
+    </div>
+    <div class="garis-ganda" aria-hidden="true"></div>
+</header>
+
+<main>
+    <section class="pembuka">
+        <div class="pembuka-teks">
+            <h1>Mau ke mana di Lombok?</h1>
+            <p class="deck">Lihat tempat wisata dan jarak aslinya lewat jalan, susun rute sendiri di peta, lalu kirim ke kami lewat WhatsApp.</p>
+            <div class="pembuka-aksi">
+                <a class="tombol" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Tanya lewat WhatsApp</a>
+                <a class="tautan" href="#rencana">Susun rute di peta</a>
+            </div>
+        </div>
+        <figure>
+            <img src="/foto/jalan-bayan-1600.webp" srcset="/foto/jalan-bayan-800.webp 800w, /foto/jalan-bayan-1600.webp 1600w, /foto/jalan-bayan-2400.webp 2400w" sizes="(max-width: 760px) 100vw, 60vw"
+                 alt="Jalan raya di Bayan, Lombok Utara, dengan pohon kelapa dan Gunung Rinjani di ujungnya" fetchpriority="high">
+            <figcaption>Jalan raya Bayan, Lombok Utara. Rinjani di ujungnya.</figcaption>
+        </figure>
+    </section>
+
+    <section class="wadah isi-jarak">
+        <div class="isi-jarak-kepala">
+            <h2>Jarak lewat jalan</h2>
+            <label class="asal">dari <select aria-label="Berangkat dari">
+    <option>Bandara Lombok</option><option>Mataram</option><option>Senggigi</option><option>Kuta Mandalika</option><option>Pelabuhan Bangsal</option><option>Pelabuhan Lembar</option>
+</select></label>
+        </div>
+        <ul class="daftar-isi">
+            <li><a href="wisata-detail.html">Desa Sade<span class="km">15 km</span></a></li>
+            <li><a href="wisata-detail.html">Tanjung Aan dan Bukit Merese<span class="km">26 km</span></a></li>
+            <li><a href="wisata-detail.html">Senggigi dan Bukit Malimbu<span class="km">47 km</span></a></li>
+            <li><a href="wisata-detail.html">Gili Trawangan<span class="km">60 km + kapal</span></a></li>
+            <li><a href="wisata-detail.html">Sembalun<span class="km">79 km</span></a></li>
+            <li><a href="wisata-detail.html">Gunung Rinjani<span class="km">81 km</span></a></li>
+        </ul>
+    </section>
+
+    <section class="wadah bagian">
+        <div class="judul-bagian">
+            <h2>Wisata di Lombok</h2>
+            <p>Jarak di bawah tiap foto dihitung lewat jalan dari Bandara Lombok. Ganti titik berangkatnya di daftar di atas.</p>
+        </div>
+        <div class="lembaran">
+            <a class="foto-kartu k-aan" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/aan-1-1600.webp" srcset="/foto/aan-1-800.webp 800w, /foto/aan-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 60vw" alt="Teluk Tanjung Aan pagi hari dilihat dari Bukit Merese, Gunung Rinjani di kejauhan" style="object-position:50% 60%" loading="lazy"></div>
+                <h3>Tanjung Aan dan Bukit Merese</h3>
+                <p class="ringkas">Teluk dengan dua jenis pasir, dan bukit sabana untuk menunggu matahari turun.</p>
+                <p class="meta"><b>26 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-meno" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/meno-1-800.webp" alt="Patung Nest di dasar laut Gili Meno" style="object-position:50% 55%" loading="lazy"></div>
+                <h3>Gili Meno</h3>
+                <p class="ringkas">Gili paling sepi, dengan 48 patung di dasar lautnya.</p>
+                <p class="meta"><b>60 km</b> + kapal</p>
+            </a>
+            <a class="foto-kartu k-selong" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/selong-1-800.webp" alt="Perahu nelayan di pasir putih Selong Belanak" style="object-position:50% 65%" loading="lazy"></div>
+                <h3>Selong Belanak</h3>
+                <p class="ringkas">Pantai landai tempat orang belajar selancar pertama kali.</p>
+                <p class="meta"><b>24 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-sade" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/sade-3-800.webp" alt="Perempuan Sasak menampi beras di depan rumah" style="object-position:28% 50%" loading="lazy"></div>
+                <h3>Desa Sade</h3>
+                <p class="ringkas">Kampung Sasak yang lantai rumahnya digosok kotoran kerbau.</p>
+                <p class="meta"><b>15 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-sukarara" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/sukarara-1-800.webp" alt="Perempuan Sasak menenun dengan alat tenun tradisional" style="object-position:50% 40%" loading="lazy"></div>
+                <h3>Desa Sukarara</h3>
+                <p class="ringkas">Desa penenun songket. Boleh duduk dan mencoba alatnya.</p>
+                <p class="meta"><b>12 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-rinjani" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/rinjani-1-1600.webp" srcset="/foto/rinjani-1-800.webp 800w, /foto/rinjani-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 75vw" alt="Kaldera Rinjani, danau Segara Anak, dan kerucut Barujari" style="object-position:50% 60%" loading="lazy"></div>
+                <h3>Gunung Rinjani</h3>
+                <p class="ringkas">3.726 meter, dengan danau Segara Anak di dalam kalderanya.</p>
+                <p class="meta"><b>81 km</b> dari bandara</p>
+            </a>
+            <p class="catatan-tepi"><b>Catatan lapangan</b>Rinjani bisa tutup mendadak. Cek status jalur sebelum beli tiket pesawat.</p>
+            <a class="foto-kartu k-senaru" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/senaru-1-800.webp" alt="Air terjun Tiu Kelep di tengah hutan Senaru" loading="lazy"></div>
+                <h3>Sendang Gile dan Tiu Kelep</h3>
+                <p class="ringkas">Dua air terjun dalam satu jalur, yang kedua harus menyeberang sungai.</p>
+                <p class="meta"><b>111 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-pink" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/pink-1-1600.webp" srcset="/foto/pink-1-800.webp 800w, /foto/pink-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 45vw" alt="Pasir merah muda Pantai Pink dengan perahu biru" loading="lazy"></div>
+                <h3>Pantai Pink</h3>
+                <p class="ringkas">Pasir merah muda di ujung tenggara, nama aslinya Pantai Tangsi.</p>
+                <p class="meta"><b>49 km</b> dari bandara</p>
+            </a>
+            <a class="foto-kartu k-nanggu" href="wisata-detail.html">
+                <div class="bingkai"><img src="/foto/nanggu-1-800.webp" alt="Perahu cadik bersandar di Gili Nanggu" style="object-position:50% 60%" loading="lazy"></div>
+                <h3>Gili Nanggu, Sudak, dan Kedis</h3>
+                <p class="ringkas">Tiga pulau kecil di barat daya, lebih sepi dari tiga Gili di utara.</p>
+                <p class="meta"><b>53 km</b> + kapal</p>
+            </a>
+        </div>
+        <div class="lanjut">
+            <a class="tautan" href="wisata.html">Lihat semua 17 tempat</a>
+            <p>Dikelompokkan menurut arah: selatan, Gili, utara, barat, timur, tengah.</p>
+        </div>
+    </section>
+
+    <section id="rencana" class="laut">
+        <div class="wadah laut-isi">
+            <div class="susun">
+                <h2>Susun rutemu</h2>
+                <p class="kata">Pilih tempat di peta. Mobilnya jalan lewat jalan yang sebenarnya, jadi kelihatan mana yang searah dan mana yang bikin capek di mobil. Yang tergambar sekarang cuma contoh.</p>
+                <ol class="rute">
+                    <li><b>Sukarara</b><span>12 km, 20 menit</span></li>
+                    <li><b>Desa Sade</b><span>20 km, 20 menit</span></li>
+                    <li><b>Selong Belanak</b><span>24 km, 40 menit</span></li>
+                    <li><b>Tanjung Aan</b><span>28 km, 50 menit</span></li>
+                </ol>
+                <p class="rute-total">Berangkat dari Bandara Lombok, total <b>84 km</b>, sekitar 2 jam 10 menit di mobil.</p>
+                <form class="kirim" onsubmit="return false">
+                    <label>Dijemput di <select aria-label="Berangkat dari">
+    <option>Bandara Lombok</option><option>Mataram</option><option>Senggigi</option><option>Kuta Mandalika</option><option>Pelabuhan Bangsal</option><option>Pelabuhan Lembar</option>
+</select></label>
+                    <label>Tanggal <input type="date"></label>
+                    <label>Orang <input type="number" value="2" min="1" max="60" inputmode="numeric"></label>
+                    <button class="tombol" type="submit"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Kirim rute ke WhatsApp</button>
+                </form>
+            </div>
+            <div class="peta">
+                <div class="peta-dalam">
+                    <img src="/peta/lombok.webp" width="1600" height="1393" alt="Peta relief Pulau Lombok dengan jalan utamanya" loading="lazy">
+                    <svg class="peta-rute" viewBox="0 0 1600 1393" aria-hidden="true">
+                        <polyline class="bayang" points="795,969 791,966 794,963 776,952 773,947 769,946 766,941 761,943 759,948 757,949 753,955 745,942 731,934 709,912 711,913 712,912 716,897 710,866"/>
+                        <polyline class="bayang" points="820,1107 823,1097 828,1086 820,1068 823,1052 822,1041 815,1037 803,1025 795,1013 783,1002 772,983 756,968 755,960 746,943 731,934 709,912 711,913 712,912 716,897 710,866"/>
+                        <polyline class="bayang" points="604,1158 608,1155 613,1162 618,1152 631,1144 634,1134 640,1128 642,1121 649,1118 662,1106 663,1097 669,1089 701,1068 710,1053 710,1044 727,1045 732,1048 775,1055 790,1051 795,1045 808,1047 811,1050 817,1048 823,1049 820,1068 828,1086 823,1097 820,1107"/>
+                        <polyline class="bayang" points="866,1226 867,1224 864,1219 866,1219 868,1211 865,1211 873,1210 876,1205 868,1201 865,1207 862,1207 861,1200 851,1193 834,1198 817,1199 806,1189 802,1193 787,1196 784,1186 781,1183 781,1175 775,1180 757,1186 757,1189 759,1194 754,1199 750,1194 739,1192 733,1193 728,1197 724,1195 720,1203 708,1202 702,1197 698,1200 683,1200 680,1203 679,1206 673,1209 665,1208 650,1187 645,1182 632,1177 632,1168 616,1164 608,1155 604,1158"/>
+                        <polyline class="jalan" pathLength="1" points="795,969 791,966 794,963 776,952 773,947 769,946 766,941 761,943 759,948 757,949 753,955 745,942 731,934 709,912 711,913 712,912 716,897 710,866"/>
+                        <polyline class="jalan" pathLength="1" points="820,1107 823,1097 828,1086 820,1068 823,1052 822,1041 815,1037 803,1025 795,1013 783,1002 772,983 756,968 755,960 746,943 731,934 709,912 711,913 712,912 716,897 710,866"/>
+                        <polyline class="jalan" pathLength="1" points="604,1158 608,1155 613,1162 618,1152 631,1144 634,1134 640,1128 642,1121 649,1118 662,1106 663,1097 669,1089 701,1068 710,1053 710,1044 727,1045 732,1048 775,1055 790,1051 795,1045 808,1047 811,1050 817,1048 823,1049 820,1068 828,1086 823,1097 820,1107"/>
+                        <polyline class="jalan" pathLength="1" points="866,1226 867,1224 864,1219 866,1219 868,1211 865,1211 873,1210 876,1205 868,1201 865,1207 862,1207 861,1200 851,1193 834,1198 817,1199 806,1189 802,1193 787,1196 784,1186 781,1183 781,1175 775,1180 757,1186 757,1189 759,1194 754,1199 750,1194 739,1192 733,1193 728,1197 724,1195 720,1203 708,1202 702,1197 698,1200 683,1200 680,1203 679,1206 673,1209 665,1208 650,1187 645,1182 632,1177 632,1168 616,1164 608,1155 604,1158"/>
+                    </svg>
+                    <span class="pin titik-asal" style="--x:795;--y:971">Bandara</span>
+                    <button class="pin dipilih kanan" style="--x:718;--y:866"><i>1</i>Sukarara</button>
+                    <button class="pin dipilih kanan" style="--x:832;--y:1100"><i>2</i>Desa Sade</button>
+                    <button class="pin dipilih kiri" style="--x:592;--y:1158"><i>3</i>Selong Belanak</button>
+                    <button class="pin dipilih kanan" style="--x:876;--y:1232"><i>4</i>Tanjung Aan</button>
+                    <button class="pin kiri" style="--x:400;--y:300">Gili Trawangan</button>
+                    <button class="pin sembunyi-hp" style="--x:446;--y:252">Gili Meno</button>
+                    <button class="pin kanan sembunyi-hp" style="--x:488;--y:322">Gili Air</button>
+                    <button class="pin" style="--x:412;--y:534">Senggigi</button>
+                    <button class="pin" style="--x:520;--y:661">Mataram</button>
+                    <button class="pin" style="--x:1001;--y:200">Tiu Kelep</button>
+                    <button class="pin kiri" style="--x:1188;--y:300">Rinjani</button>
+                    <button class="pin kanan" style="--x:1236;--y:330">Sembalun</button>
+                    <button class="pin" style="--x:903;--y:603">Benang Kelambu</button>
+                    <button class="pin" style="--x:352;--y:880">Gili Nanggu</button>
+                    <button class="pin" style="--x:1291;--y:1141">Pantai Pink</button>
+                    <button class="pin sembunyi-hp" style="--x:815;--y:1270">Kuta</button>
+                    <button class="pin kiri sembunyi-hp" style="--x:700;--y:1226">Mawun</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="paket" class="wadah bagian">
+        <div class="judul-bagian">
+            <h2>Paket yang sudah jadi</h2>
+            <p>Semua jalan pribadi, tidak digabung dengan rombongan lain. Jamnya bisa digeser dan tempatnya bisa ditukar. Anggap ini titik awal obrolan.</p>
+        </div>
+        <div class="paket-daftar">
+            <a class="paket-baris" href="paket.html"><img src="/foto/aan-1-800.webp" alt="" style="object-position:50% 60%" loading="lazy"><div><h3>Sehari di pantai selatan</h3><p class="lama">1 hari</p><p class="singgah">Sukarara, Desa Sade, Selong Belanak, Pantai Mawun, Bukit Merese</p></div><span class="harga">Tanya harga</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/meno-1-800.webp" alt="" style="object-position:50% 55%" loading="lazy"><div><h3>Tiga Gili dalam sehari</h3><p class="lama">1 hari</p><p class="singgah">Gili Meno, Gili Air, Gili Trawangan, Bukit Malimbu</p></div><span class="harga">Tanya harga</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/gilit-4-800.webp" alt="" loading="lazy"><div><h3>Jetski di Lombok <span class="label-contoh">Contoh, isi menyusul</span></h3><p class="lama">... jam</p><p class="singgah">Paket ini belum diisi. Nama, tempat, dan harganya menyusul dari pemilik.</p></div><span class="harga">Rp ...</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/senaru-1-800.webp" alt="" loading="lazy"><div><h3>Air terjun Senaru</h3><p class="lama">1 hari</p><p class="singgah">Bukit Malimbu, Sendang Gile, Tiu Kelep</p></div><span class="harga">Tanya harga</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/nanggu-1-800.webp" alt="" style="object-position:50% 60%" loading="lazy"><div><h3>Gili sepi di Sekotong</h3><p class="lama">1 hari</p><p class="singgah">Gili Nanggu, Gili Kedis, Gili Sudak</p></div><span class="harga">Tanya harga</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/sembalun-1-800.webp" alt="" loading="lazy"><div><h3>Menginap di Sembalun</h3><p class="lama">2 hari 1 malam</p><p class="singgah">Benang Kelambu, Bukit Selong, Bukit Pergasingan, Sendang Gile</p></div><span class="harga">Tanya harga</span></a>
+            <a class="paket-baris" href="paket.html"><img src="/foto/jalan-bayan-800.webp" alt="" loading="lazy"><div><h3>Keliling Lombok</h3><p class="lama">3 hari 2 malam</p><p class="singgah">Desa Sade, Kuta Mandalika, Bukit Merese, tiga Gili, Taman Narmada</p></div><span class="harga">Tanya harga</span></a>
+        </div>
+        <div class="lanjut"><p>Tidak ada yang pas? <a class="tautan" href="#rencana">Susun sendiri di peta</a> lalu kirim ke kami.</p></div>
+    </section>
+
+    <section class="kalender">
+        <div class="bagian wadah">
+            <div class="judul-bagian">
+                <h2>Kapan enaknya ke sana</h2>
+                <p>Tanggal acara tiap tahun geser, kami kabari yang pasti. Bulan ini ditandai merah.</p>
+            </div>
+            <div class="kal-gulir">
+                <div class="kal">
+                    <div class="kal-bulan" aria-hidden="true"><span></span><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span class="kini">Des</span></div>
+                    <div class="kal-baris"><b>Musim kering</b><i style="--a:5;--b:10">Mei sampai Oktober, langit paling bersih</i></div>
+                    <div class="kal-baris"><b>Rinjani dibuka</b><i style="--a:4;--b:12">Biasanya April sampai Desember</i></div>
+                    <div class="kal-baris"><b>Air terjun paling deras</b><i style="--a:1;--b:3">Januari sampai Maret</i></div>
+                    <div class="kal-baris acara"><b>Bau Nyale</b><i style="--a:2;--b:3">Feb, Mar</i></div>
+                    <div class="kal-baris acara"><b>MotoGP Mandalika</b><i style="--a:9;--b:10">Sep, Okt</i></div>
+                    <div class="kal-baris acara"><b>Perang Topat Lingsar</b><i style="--a:11;--b:12">Nov, Des</i></div>
+                </div>
+            </div>
+            <div class="kolase">
+                <figure class="k1"><img src="/foto/budaya-3-1600.webp" alt="Orang menangkap nyale di pantai saat subuh" loading="lazy"><figcaption><b>Bau Nyale</b>Sebelum matahari terbit, warga turun ke pantai selatan menangkap cacing laut.</figcaption></figure>
+                <figure class="k2"><img src="/foto/budaya-1-800.webp" alt="Penabuh gendang beleq dalam arak-arakan" loading="lazy"><figcaption><b>Gendang beleq</b>Sering muncul di arak-arakan pengantin.</figcaption></figure>
+                <figure class="k3"><img src="/foto/budaya-2-800.webp" alt="Dua petarung peresean dengan tameng dan rotan" loading="lazy"><figcaption><b>Peresean</b>Rotan lawan tameng kulit kerbau.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <section class="wadah bagian">
+        <div class="judul-bagian">
+            <h2>Catatan sebelum berangkat</h2>
+            <p>Hal kecil yang sering bikin repot kalau baru tahu di lokasi.</p>
+        </div>
+        <ul class="catatan-daftar">
+            <li><svg aria-hidden="true"><use href="/rambu.svg#longsor"/></svg><div><b>Rinjani bisa tutup mendadak.</b><p>Cek status jalur sebelum beli tiket pesawat.</p></div></li>
+            <li><svg aria-hidden="true"><use href="/rambu.svg#tanjakan"/></svg><div><b>Ke Sembalun jalannya menanjak.</b><p>Siapkan obat mabuk dan jaket.</p></div></li>
+            <li><svg aria-hidden="true"><use href="/rambu.svg#sentuh"/></svg><div><b>Jangan sentuh penyu dan karang.</b><p>Berlaku di semua Gili.</p></div></li>
+            <li><svg aria-hidden="true"><use href="/rambu.svg#sampah"/></svg><div><b>Sampah dibawa pulang.</b><p>Di pulau kecil tidak ada tempat membuangnya.</p></div></li>
+            <li><svg aria-hidden="true"><use href="/rambu.svg#pakaian"/></svg><div><b>Baju sopan di kampung dan tempat ibadah.</b><p>Lutut dan bahu tertutup.</p></div></li>
+            <li><svg aria-hidden="true"><use href="/rambu.svg#uang"/></svg><div><b>Bawa uang tunai.</b><p>Parkir, toilet, dan warung kecil jarang terima kartu.</p></div></li>
+        </ul>
+    </section>
+</main>
+<footer class="kaki">
+    <div class="tenun" aria-hidden="true"></div>
+    <div class="wadah kaki-isi">
+        <div class="kaki-ajak">
+            <h2>Kirim tanggal dan jumlah orang.</h2>
+            <p>Kami balas dengan rute dan harganya.</p>
+            <a class="tombol" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>WhatsApp</a>
+        </div>
+        <div class="kaki-kolom">
+            <a href="wisata.html">Wisata</a>
+            <a href="paket.html">Paket</a>
+            <a href="index.html#rencana">Susun rencana</a>
+            <a href="#">Makan dan oleh-oleh</a>
+            <a href="#">Kontak</a>
+        </div>
+        <div class="kaki-kolom">
+            <a href="#">Kredit foto dan peta</a>
+            <span>Foto dari Wikimedia Commons dan Flickr (Creative Commons). Peta dari OpenStreetMap.</span>
+        </div>
+    </div>
+    <div class="wadah kaki-bawah"><span>&copy; 2026 Tour de Lombok</span><span>Lombok, Nusa Tenggara Barat</span></div>
+</footer>
+<div class="bawah-hp">
+    <a href="index.html#rencana">Rencanaku <b>0</b></a>
+    <a class="hijau" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Tanya di WhatsApp</a>
+</div>
+</body>
+</html>

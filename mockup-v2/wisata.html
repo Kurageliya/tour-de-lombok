@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Wisata di Lombok | Tour de Lombok</title>
+    <meta name="theme-color" content="#f3ecdd">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Gloock&family=Source+Serif+4:ital,opsz,wght@0,8..60,400;0,8..60,600;1,8..60,400&display=swap">
+    <link rel="stylesheet" href="mockup.css">
+</head>
+<body>
+<header class="kepala">
+    <div class="wadah kepala-isi">
+        <a class="merek" href="index.html">Tour de Lombok</a>
+        <nav class="menu" aria-label="Menu utama">
+            <a href="wisata.html" aria-current="page">Wisata</a>
+            <a href="paket.html">Paket</a>
+            <a href="#"><span class="panjang">Makan dan oleh-oleh</span><span class="pendek">Oleh-oleh</span></a>
+            <a href="#">Kontak</a>
+        </nav>
+        <a class="ke-rencana" href="index.html#rencana">Rencanaku <b>0</b></a>
+        <a class="tombol" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>WhatsApp</a>
+    </div>
+    <div class="garis-ganda" aria-hidden="true"></div>
+</header>
+
+<main>
+    <section class="wadah kepala-halaman">
+        <h1>Wisata di Lombok</h1>
+        <div class="judul-bagian" style="margin-top:22px">
+            <p style="max-width:52ch">17 tempat, dikelompokkan menurut arah dari Bandara Lombok. Jarak dihitung lewat jalan, bukan garis lurus.</p>
+        </div>
+    </section>
+    <div class="saring">
+        <div class="wadah saring-isi">
+            <div class="saring-pilih" role="group" aria-label="Wilayah">
+                <button type="button" aria-pressed="true">Semua</button>
+                <button type="button" aria-pressed="false">Selatan</button>
+                <button type="button" aria-pressed="false">Gili</button>
+                <button type="button" aria-pressed="false">Utara</button>
+                <button type="button" aria-pressed="false">Barat</button>
+                <button type="button" aria-pressed="false">Timur</button>
+                <button type="button" aria-pressed="false">Tengah</button>
+            </div>
+            <label class="asal">Jarak dari <select aria-label="Berangkat dari">
+    <option>Bandara Lombok</option><option>Mataram</option><option>Senggigi</option><option>Kuta Mandalika</option><option>Pelabuhan Bangsal</option><option>Pelabuhan Lembar</option>
+</select></label>
+        </div>
+    </div>
+        <section class="wilayah wadah" id="selatan"><div class="wilayah-nama"><h2>Lombok selatan</h2><p>Pantai berbukit di sekitar Kuta, paling dekat dari bandara.</p><p class="hitung">4 tempat</p></div><div class="deret">
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/kuta-1-1600.webp" srcset="/foto/kuta-1-800.webp 800w, /foto/kuta-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Pantai Seger dengan air jernih dan bukit hijau di belakangnya" loading="lazy"></div><h3>Kuta Mandalika</h3><p class="ringkas">Pantai, bukit Seger, dan sirkuit MotoGP dalam satu kawasan.</p><p class="meta"><b>24 km</b> dari bandara</p></a>
+            <a class="foto-kartu turun" href="wisata-detail.html"><div class="bingkai"><img src="/foto/aan-1-1600.webp" srcset="/foto/aan-1-800.webp 800w, /foto/aan-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Teluk Tanjung Aan pagi hari dilihat dari Bukit Merese, Gunung Rinjani di kejauhan" style="object-position:50% 60%" loading="lazy"></div><h3>Tanjung Aan dan Bukit Merese</h3><p class="ringkas">Teluk dengan dua jenis pasir, dan bukit sabana untuk menunggu matahari turun.</p><p class="meta"><b>26 km</b> dari bandara</p></a>
+            <a class="foto-kartu " href="wisata-detail.html"><div class="bingkai"><img src="/foto/selong-1-1600.webp" srcset="/foto/selong-1-800.webp 800w, /foto/selong-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Perahu nelayan di pasir putih Selong Belanak" style="object-position:50% 65%" loading="lazy"></div><h3>Selong Belanak</h3><p class="ringkas">Pantai landai tempat orang belajar selancar pertama kali.</p><p class="meta"><b>24 km</b> dari bandara</p></a>
+            <a class="foto-kartu turun" href="wisata-detail.html"><div class="bingkai"><img src="/foto/mawun-1-1600.webp" srcset="/foto/mawun-1-800.webp 800w, /foto/mawun-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Pantai Mawun dengan bukit hijau di ujung teluk" loading="lazy"></div><h3>Pantai Mawun</h3><p class="ringkas">Teluk tapal kuda di antara Kuta dan Selong Belanak, biasanya sepi.</p><p class="meta"><b>29 km</b> dari bandara</p></a>
+        </div></section>
+        <section class="wilayah wadah" id="gili"><div class="wilayah-nama"><h2>Gili, naik kapal</h2><p>Jaraknya sampai pelabuhan, lalu menyeberang.</p><p class="hitung">4 tempat</p></div><div class="deret">
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/gilit-4-1600.webp" srcset="/foto/gilit-4-800.webp 800w, /foto/gilit-4-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Air biru jernih dan pantai Gili Trawangan" loading="lazy"></div><h3>Gili Trawangan</h3><p class="ringkas">Gili yang paling ramai. Tidak ada motor, kelilingnya pakai sepeda.</p><p class="meta"><b>60 km + kapal</b> dari bandara</p></a>
+            <a class="foto-kartu " href="wisata-detail.html"><div class="bingkai"><img src="/foto/meno-1-1600.webp" srcset="/foto/meno-1-800.webp 800w, /foto/meno-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Patung Nest di dasar laut Gili Meno" style="object-position:50% 55%" loading="lazy"></div><h3>Gili Meno</h3><p class="ringkas">Gili paling sepi, dengan 48 patung di dasar lautnya.</p><p class="meta"><b>60 km + kapal</b> dari bandara</p></a>
+            <a class="foto-kartu turun" href="wisata-detail.html"><div class="bingkai"><img src="/foto/giliair-1-1600.webp" srcset="/foto/giliair-1-800.webp 800w, /foto/giliair-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Pantai timur Gili Air dengan pegunungan Lombok di seberang" loading="lazy"></div><h3>Gili Air</h3><p class="ringkas">Gili terdekat dari Bangsal, kampungnya masih terasa.</p><p class="meta"><b>60 km + kapal</b> dari bandara</p></a>
+            <a class="foto-kartu " href="wisata-detail.html"><div class="bingkai"><img src="/foto/nanggu-1-1600.webp" srcset="/foto/nanggu-1-800.webp 800w, /foto/nanggu-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Perahu cadik bersandar di Gili Nanggu" style="object-position:50% 60%" loading="lazy"></div><h3>Gili Nanggu, Sudak, dan Kedis</h3><p class="ringkas">Tiga pulau kecil di barat daya, lebih sepi dari tiga Gili di utara.</p><p class="meta"><b>53 km + kapal</b> dari bandara</p></a>
+        </div></section>
+        <section class="wilayah wadah" id="utara"><div class="wilayah-nama"><h2>Lombok utara</h2><p>Rinjani dan lembah serta air terjun di kakinya.</p><p class="hitung">3 tempat</p></div><div class="deret">
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/rinjani-1-1600.webp" srcset="/foto/rinjani-1-800.webp 800w, /foto/rinjani-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Kaldera Rinjani, danau Segara Anak, dan kerucut Barujari" style="object-position:50% 60%" loading="lazy"></div><h3>Gunung Rinjani</h3><p class="ringkas">3.726 meter, dengan danau Segara Anak di dalam kalderanya.</p><p class="meta"><b>81 km</b> dari bandara</p></a>
+            <a class="foto-kartu " href="wisata-detail.html"><div class="bingkai"><img src="/foto/sembalun-1-1600.webp" srcset="/foto/sembalun-1-800.webp 800w, /foto/sembalun-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Lembah Sembalun berkabut saat matahari terbit" loading="lazy"></div><h3>Sembalun</h3><p class="ringkas">Lembah sawah dan kebun di kaki Rinjani, dinginnya beneran.</p><p class="meta"><b>79 km</b> dari bandara</p></a>
+            <a class="foto-kartu turun" href="wisata-detail.html"><div class="bingkai"><img src="/foto/senaru-1-1600.webp" srcset="/foto/senaru-1-800.webp 800w, /foto/senaru-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Air terjun Tiu Kelep di tengah hutan Senaru" loading="lazy"></div><h3>Sendang Gile dan Tiu Kelep</h3><p class="ringkas">Dua air terjun dalam satu jalur, yang kedua harus menyeberang sungai.</p><p class="meta"><b>111 km</b> dari bandara</p></a>
+        </div></section>
+        <section class="wilayah wadah" id="barat"><div class="wilayah-nama"><h2>Lombok barat</h2><p>Kota Mataram dan jalan pantai ke arah Senggigi.</p><p class="hitung">2 tempat</p></div><div class="deret">
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/senggigi-2-1600.webp" srcset="/foto/senggigi-2-800.webp 800w, /foto/senggigi-2-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Matahari terbenam dari puncak Malimbu" loading="lazy"></div><h3>Senggigi dan Bukit Malimbu</h3><p class="ringkas">Jalan pantai berkelok dengan sunset ke arah Gunung Agung.</p><p class="meta"><b>47 km</b> dari bandara</p></a>
+            <a class="foto-kartu " href="wisata-detail.html"><div class="bingkai"><img src="/foto/mataram-1-1600.webp" srcset="/foto/mataram-1-800.webp 800w, /foto/mataram-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Kubah Islamic Center Mataram dengan motif tenun Sasak" loading="lazy"></div><h3>Mataram, Narmada, dan Lingsar</h3><p class="ringkas">Masjid berkubah motif Sasak, taman raja, dan pura yang dipakai dua keyakinan.</p><p class="meta"><b>35 km</b> dari bandara</p></a>
+        </div></section>
+        <section class="wilayah wadah" id="timur"><div class="wilayah-nama"><h2>Lombok timur</h2><p>Satu tempat, di ujung tenggara pulau.</p><p class="hitung">1 tempat</p></div><div class="deret">
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/pink-1-1600.webp" srcset="/foto/pink-1-800.webp 800w, /foto/pink-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Pasir merah muda Pantai Pink dengan perahu biru" loading="lazy"></div><h3>Pantai Pink</h3><p class="ringkas">Pasir merah muda di ujung tenggara, nama aslinya Pantai Tangsi.</p><p class="meta"><b>49 km</b> dari bandara</p></a>
+        </div></section>
+        <section class="wilayah wadah" id="tengah"><div class="wilayah-nama"><h2>Lombok tengah</h2><p>Kampung Sasak, penenun songket, dan air terjun di lereng selatan Rinjani.</p><p class="hitung">3 tempat</p></div><div class="deret">
+            <a class="foto-kartu tegak" href="wisata-detail.html"><div class="bingkai"><img src="/foto/sade-3-1600.webp" srcset="/foto/sade-3-800.webp 800w, /foto/sade-3-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Perempuan Sasak menampi beras di depan rumah" style="object-position:28% 50%" loading="lazy"></div><h3>Desa Sade</h3><p class="ringkas">Kampung Sasak yang lantai rumahnya digosok kotoran kerbau.</p><p class="meta"><b>15 km</b> dari bandara</p></a>
+            <a class="foto-kartu tegak turun" href="wisata-detail.html"><div class="bingkai"><img src="/foto/sukarara-1-1600.webp" srcset="/foto/sukarara-1-800.webp 800w, /foto/sukarara-1-1600.webp 1600w" sizes="(max-width: 760px) 50vw, 30vw" alt="Perempuan Sasak menenun dengan alat tenun tradisional" style="object-position:50% 40%" loading="lazy"></div><h3>Desa Sukarara</h3><p class="ringkas">Desa penenun songket. Boleh duduk dan mencoba alatnya.</p><p class="meta"><b>12 km</b> dari bandara</p></a>
+            <a class="foto-kartu lebar" href="wisata-detail.html"><div class="bingkai"><img src="/foto/benang-1-1600.webp" srcset="/foto/benang-1-800.webp 800w, /foto/benang-1-1600.webp 1600w" sizes="(max-width: 760px) 100vw, 62vw" alt="Air terjun Benang Kelambu di tebing penuh tanaman" style="object-position:50% 40%" loading="lazy"></div><h3>Benang Stokel dan Benang Kelambu</h3><p class="ringkas">Air keluar dari sela tanaman dan jatuh seperti kelambu.</p><p class="meta"><b>33 km</b> dari bandara</p></a>
+        </div></section>
+</main>
+<footer class="kaki">
+    <div class="tenun" aria-hidden="true"></div>
+    <div class="wadah kaki-isi">
+        <div class="kaki-ajak">
+            <h2>Kirim tanggal dan jumlah orang.</h2>
+            <p>Kami balas dengan rute dan harganya.</p>
+            <a class="tombol" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>WhatsApp</a>
+        </div>
+        <div class="kaki-kolom">
+            <a href="wisata.html">Wisata</a>
+            <a href="paket.html">Paket</a>
+            <a href="index.html#rencana">Susun rencana</a>
+            <a href="#">Makan dan oleh-oleh</a>
+            <a href="#">Kontak</a>
+        </div>
+        <div class="kaki-kolom">
+            <a href="#">Kredit foto dan peta</a>
+            <span>Foto dari Wikimedia Commons dan Flickr (Creative Commons). Peta dari OpenStreetMap.</span>
+        </div>
+    </div>
+    <div class="wadah kaki-bawah"><span>&copy; 2026 Tour de Lombok</span><span>Lombok, Nusa Tenggara Barat</span></div>
+</footer>
+<div class="bawah-hp">
+    <a href="index.html#rencana">Rencanaku <b>0</b></a>
+    <a class="hijau" href="#"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Tanya di WhatsApp</a>
+</div>
+</body>
+</html>
