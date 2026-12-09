@@ -1,0 +1,469 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Tour de Lombok, pemandu wisata Lombok</title>
+    <meta name="description" content="Pemandu wisata di Lombok. Lihat tempat wisata, jarak aslinya, susun rute sendiri di peta, lalu kirim lewat WhatsApp.">
+    <meta name="theme-color" content="#663a18">
+    <meta property="og:title" content="Tour de Lombok, pemandu wisata Lombok">
+    <meta property="og:description" content="Pemandu wisata di Lombok. Lihat tempat wisata, jarak aslinya, susun rute sendiri di peta, lalu kirim lewat WhatsApp.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta property="og:image" content="https://kurageliya.github.io/tour-de-lombok/og.jpg">
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="preload" href="/font/overpass.woff2" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" href="/css/gaya.css?v=1">
+    <link rel="stylesheet" href="mockup.css">
+    <script src="/js/situs.js?v=1" defer></script>
+</head>
+<body data-dasar="/" data-wa="https://wa.me/" data-nama="Tour de Lombok">
+<header class="atas">
+    <div class="wadah atas-isi">
+        <a class="merek" href="index.html" aria-label="Tour de Lombok, ke beranda">
+            <svg aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span>Tour de Lombok</span>
+        </a>
+        <nav class="menu" aria-label="Menu utama">
+            <a href="/wisata">Wisata</a>
+            <a href="/paket">Paket</a>
+            <a href="/oleh-oleh"><span class="panjang">Makan dan oleh-oleh</span><span class="pendek">Oleh-oleh</span></a>
+            <a href="/kontak">Kontak</a>
+        </nav>
+        <a class="ke-rencana" href="index.html#rencana">Rencanaku <b data-jumlah-rencana>0</b></a>
+        <a class="tombol hijau atas-wa" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>WhatsApp
+        </a>
+    </div>
+</header>
+
+<main>
+    <!-- Papan jalan -->
+    <section class="hero">
+        <div class="hero-foto">
+            <img src="/foto/jalan-bayan-1600.webp" srcset="/foto/jalan-bayan-800.webp 800w, /foto/jalan-bayan-1600.webp 1600w, /foto/jalan-bayan-2400.webp 2400w" sizes="100vw"
+                 alt="Jalan raya di Bayan, Lombok Utara, dengan pohon kelapa dan Gunung Rinjani di ujungnya" fetchpriority="high">
+        </div>
+        <div class="wadah hero-isi">
+            <div class="tiang">
+                <div class="papan">
+                    <h1>Mau ke mana di Lombok?</h1>
+                    <label class="asal">Jarak dari
+                        <select data-asal>
+                            <option value="bandara">Bandara Lombok</option>
+                            <option value="mataram">Mataram</option>
+                            <option value="senggigi">Senggigi</option>
+                            <option value="kuta">Kuta Mandalika</option>
+                            <option value="bangsal">Pelabuhan Bangsal</option>
+                            <option value="lembar">Pelabuhan Lembar</option>
+                        </select>
+                    </label>
+                    <ul>
+                        
+                            <li>
+                                <a href="wisata-detail.html" data-titik="aan">
+                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                                    <span class="papan-nama">Tanjung Aan</span>
+                                    <span class="papan-km"><b data-km>26</b> km</span>
+                                </a>
+                            </li>
+                        
+                            <li>
+                                <a href="wisata-detail.html" data-titik="sade">
+                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                                    <span class="papan-nama">Desa Sade</span>
+                                    <span class="papan-km"><b data-km>15</b> km</span>
+                                </a>
+                            </li>
+                        
+                            <li>
+                                <a href="wisata-detail.html" data-titik="senggigi">
+                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                                    <span class="papan-nama">Senggigi</span>
+                                    <span class="papan-km"><b data-km>47</b> km</span>
+                                </a>
+                            </li>
+                        
+                            <li>
+                                <a href="wisata-detail.html" data-titik="bangsal">
+                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                                    <span class="papan-nama">Gili Trawangan</span>
+                                    <span class="papan-km"><b data-km>60</b> km</span>
+                                </a>
+                            </li>
+                        
+                            <li>
+                                <a href="wisata-detail.html" data-titik="sembalun">
+                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                                    <span class="papan-nama">Sembalun</span>
+                                    <span class="papan-km"><b data-km>79</b> km</span>
+                                </a>
+                            </li>
+                        
+                    </ul>
+                </div>
+                <a class="papan-arah" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener">
+                    <svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>
+                    <span>Tanya lewat WhatsApp</span>
+                    <svg class="kanan" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wisata -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Wisata di Lombok</h2>
+            <p>Papan di tiap foto menunjukkan jarak lewat jalan dari <span data-nama-asal>Bandara Lombok</span>. Ganti titik berangkatnya di papan besar tadi.</p>
+        </div>
+        <div class="wisata-grid">
+<a class="petak p-fitur" href="wisata-detail.html" data-slug="gunung-rinjani">
+    <span class="petak-foto">
+        <img src="/foto/rinjani-1-800.webp" srcset="/foto/rinjani-1-800.webp 800w, /foto/rinjani-1-1600.webp 1600w" sizes="(max-width: 700px) 92vw, 1300px" alt="Kaldera Rinjani, danau Segara Anak, dan kerucut Barujari" style="object-position:50% 62%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="rinjani">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>81</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Gunung Rinjani</span>
+    <span class="petak-ringkas">3.726 meter, dengan danau Segara Anak di dalam kalderanya.</span>
+</a>
+<div class="wisata-kotak">
+<a class="petak " href="wisata-detail.html" data-slug="tanjung-aan">
+    <span class="petak-foto">
+        <img src="/foto/aan-1-800.webp" srcset="/foto/aan-1-800.webp 800w, /foto/aan-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Teluk Tanjung Aan pagi hari dilihat dari Bukit Merese, Gunung Rinjani di kejauhan" style="object-position:50% 62%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="aan">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>26</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Tanjung Aan dan Bukit Merese</span>
+    <span class="petak-ringkas">Teluk dengan dua jenis pasir, dan bukit sabana untuk menunggu matahari turun.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="gili-meno">
+    <span class="petak-foto">
+        <img src="/foto/meno-1-800.webp" srcset="/foto/meno-1-800.webp 800w, /foto/meno-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Patung Nest di dasar laut Gili Meno" style="object-position:50% 38%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="bangsal">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>60</b> km + kapal</span>
+        </span>
+    </span>
+    <span class="petak-nama">Gili Meno</span>
+    <span class="petak-ringkas">Gili paling sepi, dengan 48 patung di dasar lautnya.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="selong-belanak">
+    <span class="petak-foto">
+        <img src="/foto/selong-1-800.webp" srcset="/foto/selong-1-800.webp 800w, /foto/selong-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Perahu nelayan di pasir putih Selong Belanak" style="object-position:50% 62%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="selong">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>24</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Selong Belanak</span>
+    <span class="petak-ringkas">Pantai landai tempat orang belajar selancar pertama kali.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="desa-sade">
+    <span class="petak-foto">
+        <img src="/foto/sade-3-800.webp" srcset="/foto/sade-3-800.webp 800w, /foto/sade-3-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Perempuan Sasak menampi beras di depan rumah" style="object-position:30% 40%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="sade">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>15</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Desa Sade</span>
+    <span class="petak-ringkas">Kampung Sasak yang lantai rumahnya digosok kotoran kerbau.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="desa-sukarara">
+    <span class="petak-foto">
+        <img src="/foto/sukarara-1-800.webp" srcset="/foto/sukarara-1-800.webp 800w, /foto/sukarara-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Perempuan Sasak menenun dengan alat tenun tradisional" style="object-position:50% 36%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="sukarara">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>12</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Desa Sukarara</span>
+    <span class="petak-ringkas">Desa penenun songket. Boleh duduk dan mencoba alatnya.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="sendang-gile-tiu-kelep">
+    <span class="petak-foto">
+        <img src="/foto/senaru-1-800.webp" srcset="/foto/senaru-1-800.webp 800w, /foto/senaru-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Air terjun Tiu Kelep di tengah hutan Senaru" style="object-position:50% 45%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="senaru">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>111</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Sendang Gile dan Tiu Kelep</span>
+    <span class="petak-ringkas">Dua air terjun dalam satu jalur, yang kedua harus menyeberang sungai.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="pantai-pink">
+    <span class="petak-foto">
+        <img src="/foto/pink-1-800.webp" srcset="/foto/pink-1-800.webp 800w, /foto/pink-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Pasir merah muda Pantai Pink dengan perahu biru" style="object-position:50% 58%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="pink">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>49</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Pantai Pink</span>
+    <span class="petak-ringkas">Pasir merah muda di ujung tenggara, nama aslinya Pantai Tangsi.</span>
+</a>
+<a class="petak " href="wisata-detail.html" data-slug="gili-nanggu">
+    <span class="petak-foto">
+        <img src="/foto/nanggu-1-800.webp" srcset="/foto/nanggu-1-800.webp 800w, /foto/nanggu-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Perahu cadik bersandar di Gili Nanggu" style="object-position:50% 58%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="tawun">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>53</b> km + kapal</span>
+        </span>
+    </span>
+    <span class="petak-nama">Gili Nanggu, Sudak, dan Kedis</span>
+    <span class="petak-ringkas">Tiga pulau kecil di barat daya, lebih sepi dari tiga Gili di utara.</span>
+</a>
+<a class="petak p-sembunyi-hp" href="wisata-detail.html" data-slug="kuta-mandalika">
+    <span class="petak-foto">
+        <img src="/foto/kuta-1-800.webp" srcset="/foto/kuta-1-800.webp 800w, /foto/kuta-1-1600.webp 1600w" sizes="(max-width: 700px) 46vw, 31vw" alt="Pantai Seger dengan air jernih dan bukit hijau di belakangnya" style="object-position:50% 55%" loading="lazy" decoding="async">
+        <span class="plat" data-titik="kuta">
+            <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            <span><b data-km>24</b> km</span>
+        </span>
+    </span>
+    <span class="petak-nama">Kuta Mandalika</span>
+    <span class="petak-ringkas">Pantai, bukit Seger, dan sirkuit MotoGP dalam satu kawasan.</span>
+</a>
+</div>
+</div>
+        <p class="lanjut"><a href="/wisata">Lihat semua 17 tempat</a></p>
+    </section>
+
+    <!-- Peta rencana -->
+    <section id="rencana" class="laut">
+        <div class="wadah laut-isi">
+            <div class="susun">
+                <h2>Susun rutemu</h2>
+                <p class="susun-kata" data-kata>Pilih tempat di peta. Mobilnya jalan lewat jalan yang sebenarnya, jadi kelihatan mana yang searah dan mana yang bikin capek di mobil.</p>
+                <ol class="susun-daftar" data-daftar></ol>
+                <p class="susun-total" data-total hidden></p>
+                <p class="susun-saran" data-saran hidden></p>
+                <div class="susun-alat">
+                    <button type="button" data-rapikan hidden>Rapikan urutan</button>
+                    <button type="button" data-kosongkan hidden>Kosongkan</button>
+                </div>
+                <form class="susun-kirim" data-kirim>
+                    <label>Dijemput di
+                        <select data-asal name="asal">
+                            <option value="bandara">Bandara Lombok</option>
+                            <option value="mataram">Mataram</option>
+                            <option value="senggigi">Senggigi</option>
+                            <option value="kuta">Kuta Mandalika</option>
+                            <option value="bangsal">Pelabuhan Bangsal</option>
+                            <option value="lembar">Pelabuhan Lembar</option>
+                        </select>
+                    </label>
+                    <label>Tanggal <input type="date" name="tanggal"></label>
+                    <label>Orang <input type="number" name="orang" min="1" max="60" value="2" inputmode="numeric"></label>
+                    <button class="tombol hijau" type="submit"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Kirim rute ke WhatsApp</button>
+                </form>
+            </div>
+            <div class="peta" data-peta="susun">
+                <div class="peta-dalam">
+                    <img class="peta-dasar" src="/peta/lombok.webp" width="1600" height="1393" alt="Peta relief Pulau Lombok dengan jalan utamanya" loading="lazy" decoding="async">
+                    <svg class="peta-rute" viewBox="0 0 1600 1393" aria-hidden="true"></svg>
+                    <button type="button" class="pin" data-slug="kuta-mandalika" data-titik="kuta" data-pin="kuta" data-nama="Kuta Mandalika" data-kapal="0">Kuta Mandalika</button><button type="button" class="pin" data-slug="tanjung-aan" data-titik="aan" data-pin="aan" data-nama="Tanjung Aan" data-kapal="0">Tanjung Aan</button><button type="button" class="pin" data-slug="selong-belanak" data-titik="selong" data-pin="selong" data-nama="Selong Belanak" data-kapal="0">Selong Belanak</button><button type="button" class="pin" data-slug="pantai-mawun" data-titik="mawun" data-pin="mawun" data-nama="Mawun" data-kapal="0">Mawun</button><button type="button" class="pin" data-slug="gili-trawangan" data-titik="bangsal" data-pin="gilit" data-nama="Gili Trawangan" data-kapal="30">Gili Trawangan</button><button type="button" class="pin" data-slug="gili-meno" data-titik="bangsal" data-pin="meno" data-nama="Gili Meno" data-kapal="25">Gili Meno</button><button type="button" class="pin" data-slug="gili-air" data-titik="bangsal" data-pin="giliair" data-nama="Gili Air" data-kapal="15">Gili Air</button><button type="button" class="pin" data-slug="gili-nanggu" data-titik="tawun" data-pin="nanggu" data-nama="Gili Nanggu" data-kapal="20">Gili Nanggu</button><button type="button" class="pin" data-slug="gunung-rinjani" data-titik="rinjani" data-pin="rinjani" data-nama="Rinjani" data-kapal="0">Rinjani</button><button type="button" class="pin" data-slug="sembalun" data-titik="sembalun" data-pin="sembalun" data-nama="Sembalun" data-kapal="0">Sembalun</button><button type="button" class="pin" data-slug="sendang-gile-tiu-kelep" data-titik="senaru" data-pin="senaru" data-nama="Tiu Kelep" data-kapal="0">Tiu Kelep</button><button type="button" class="pin" data-slug="senggigi" data-titik="senggigi" data-pin="senggigi" data-nama="Senggigi" data-kapal="0">Senggigi</button><button type="button" class="pin" data-slug="mataram-narmada-lingsar" data-titik="mataram" data-pin="mataram" data-nama="Mataram" data-kapal="0">Mataram</button><button type="button" class="pin" data-slug="pantai-pink" data-titik="pink" data-pin="pink" data-nama="Pantai Pink" data-kapal="0">Pantai Pink</button><button type="button" class="pin" data-slug="desa-sade" data-titik="sade" data-pin="sade" data-nama="Desa Sade" data-kapal="0">Desa Sade</button><button type="button" class="pin" data-slug="desa-sukarara" data-titik="sukarara" data-pin="sukarara" data-nama="Sukarara" data-kapal="0">Sukarara</button><button type="button" class="pin" data-slug="benang-kelambu" data-titik="benang" data-pin="benang" data-nama="Benang Kelambu" data-kapal="0">Benang Kelambu</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paket -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Paket yang sudah jadi</h2>
+            <p>Jamnya bisa digeser dan tempatnya bisa ditukar. Anggap ini titik awal obrolan.</p>
+        </div>
+        <div class="papan-jadwal">
+            <a class="jadwal" href="/paket/pantai-selatan">
+    <img src="/foto/aan-1-800.webp" alt="Teluk Tanjung Aan dari Bukit Merese" style="object-position:50% 60%" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Sehari di pantai selatan</b><span>1 hari</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Sukarara</span></span><span class="strip-henti"><i></i><span>Desa Sade</span></span><span class="strip-henti"><i></i><span>Selong Belanak</span></span><span class="strip-henti"><i></i><span>Pantai Mawun</span></span><span class="strip-henti"><i></i><span>Bukit Merese</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a><a class="jadwal" href="/paket/tiga-gili">
+    <img src="/foto/meno-1-800.webp" alt="Patung Nest di dasar laut Gili Meno" style="object-position:50% 55%" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Tiga Gili dalam sehari</b><span>1 hari</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Gili Meno</span></span><span class="strip-henti"><i></i><span>Gili Air</span></span><span class="strip-henti"><i></i><span>Gili Trawangan</span></span><span class="strip-henti"><i></i><span>Bukit Malimbu</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a><a class="jadwal" href="/paket/air-terjun-utara">
+    <img src="/foto/senaru-1-800.webp" alt="Air terjun Tiu Kelep" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Air terjun Senaru</b><span>1 hari</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Bukit Malimbu</span></span><span class="strip-henti"><i></i><span>Sendang Gile</span></span><span class="strip-henti"><i></i><span>Tiu Kelep</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a><a class="jadwal" href="/paket/gili-sekotong">
+    <img src="/foto/nanggu-1-800.webp" alt="Perahu cadik di Gili Nanggu" style="object-position:50% 60%" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Gili sepi di Sekotong</b><span>1 hari</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Gili Nanggu</span></span><span class="strip-henti"><i></i><span>Gili Kedis</span></span><span class="strip-henti"><i></i><span>Gili Sudak</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a><a class="jadwal" href="/paket/sembalun-menginap">
+    <img src="/foto/sembalun-1-800.webp" alt="Lembah Sembalun saat matahari terbit" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Menginap di Sembalun</b><span>2 hari 1 malam</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Benang Kelambu</span></span><span class="strip-henti"><i></i><span>Bukit Selong</span></span><span class="strip-henti"><i></i><span>Bukit Pergasingan</span></span><span class="strip-henti"><i></i><span>Sendang Gile</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a><a class="jadwal" href="/paket/keliling-lombok">
+    <img src="/foto/jalan-bayan-800.webp" alt="Jalan raya dengan Gunung Rinjani di kejauhan" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b>Keliling Lombok</b><span>3 hari 2 malam</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use href="/rambu.svg#mobil"/></svg>
+        <span class="strip-henti"><i></i><span>Desa Sade</span></span><span class="strip-henti"><i></i><span>Kuta Mandalika</span></span><span class="strip-henti"><i></i><span>Bukit Merese</span></span><span class="strip-henti"><i></i><span>Gili Meno</span></span><span class="strip-henti"><i></i><span>Gili Air</span></span><span class="strip-henti"><i></i><span>Gili Trawangan</span></span><span class="strip-henti"><i></i><span>Islamic Center</span></span><span class="strip-henti"><i></i><span>Taman Narmada</span></span>
+    </span>
+    <span class="jadwal-harga">Tanya harga</span>
+</a>
+        </div>
+    </section>
+
+    <!-- Kalender -->
+    <section class="kalender">
+        <div class="wadah">
+            <div class="judul-baris">
+                <h2>Kapan enaknya ke sana</h2>
+                <p>Mobil parkir di bulan ini. Tanggal acara tiap tahun geser, kami kabari yang pasti.</p>
+            </div>
+            <div class="kal-gulir">
+                <div class="kal" data-kalender>
+                    <div class="kal-bulan" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span></div>
+                    <div class="kal-jalan" aria-hidden="true"><svg class="kal-mobil"><use href="/rambu.svg#mobil"/></svg></div>
+                    <div class="kal-baris"><b>Musim kering</b><i style="--a:5;--b:10">Mei sampai Oktober, langit paling bersih</i></div>
+                    <div class="kal-baris"><b>Rinjani dibuka</b><i style="--a:4;--b:12">Biasanya April sampai Desember</i></div>
+                    <div class="kal-baris"><b>Bau Nyale</b><i style="--a:2;--b:3">Feb, Mar</i></div>
+                    <div class="kal-baris"><b>MotoGP Mandalika</b><i style="--a:9;--b:10">Sep, Okt</i></div>
+                    <div class="kal-baris"><b>Perang Topat Lingsar</b><i style="--a:11;--b:12">Nov, Des</i></div>
+                    <div class="kal-baris"><b>Air terjun paling deras</b><i style="--a:1;--b:3">Januari sampai Maret</i></div>
+                </div>
+            </div>
+            <div class="kal-foto">
+                <figure><img src="/foto/budaya-3-800.webp" alt="Orang menangkap nyale di pantai saat subuh" loading="lazy"><figcaption>Bau Nyale, sebelum matahari terbit</figcaption></figure>
+                <figure><img src="/foto/budaya-1-800.webp" alt="Penabuh gendang beleq dalam arak-arakan" loading="lazy"><figcaption>Gendang beleq, sering muncul di arak-arakan pengantin</figcaption></figure>
+                <figure><img src="/foto/budaya-2-800.webp" alt="Dua petarung peresean" loading="lazy"><figcaption>Peresean, rotan lawan tameng kulit kerbau</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rambu -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Rambu sebelum berangkat</h2>
+            <p>Hal kecil yang sering bikin repot kalau baru tahu di lokasi.</p>
+        </div>
+        <ul class="rambu-daftar">
+            <li><span class="rambu awas" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        <rect x="15" y="15" width="70" height="70" rx="7" transform="rotate(45 50 50)" class="r-isi"/>
+        <rect x="20" y="20" width="60" height="60" rx="4" transform="rotate(45 50 50)" class="r-garis"/>
+        
+        
+        <svg class="r-gambar" x="28" y="28" width="44" height="44"><use href="/rambu.svg#longsor"/></svg>
+        
+    </svg>
+</span><p><b>Rinjani bisa tutup mendadak.</b> Cek status jalur sebelum beli tiket pesawat.</p></li>
+            <li><span class="rambu awas" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        <rect x="15" y="15" width="70" height="70" rx="7" transform="rotate(45 50 50)" class="r-isi"/>
+        <rect x="20" y="20" width="60" height="60" rx="4" transform="rotate(45 50 50)" class="r-garis"/>
+        
+        
+        <svg class="r-gambar" x="28" y="28" width="44" height="44"><use href="/rambu.svg#tanjakan"/></svg>
+        
+    </svg>
+</span><p><b>Ke Sembalun jalannya menanjak.</b> Siapkan obat mabuk dan jaket.</p></li>
+            <li><span class="rambu jangan" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        
+        
+        <circle cx="50" cy="50" r="46" class="r-isi"/>
+        
+        <svg class="r-gambar" x="28" y="28" width="44" height="44"><use href="/rambu.svg#sentuh"/></svg>
+        <path d="M19 19 81 81" class="r-coret"/>
+    </svg>
+</span><p><b>Jangan sentuh penyu dan karang.</b> Berlaku di semua Gili.</p></li>
+            <li><span class="rambu jangan" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        
+        
+        <circle cx="50" cy="50" r="46" class="r-isi"/>
+        
+        <svg class="r-gambar" x="28" y="28" width="44" height="44"><use href="/rambu.svg#sampah"/></svg>
+        <path d="M19 19 81 81" class="r-coret"/>
+    </svg>
+</span><p><b>Sampah dibawa pulang.</b> Di pulau kecil tidak ada tempat membuangnya.</p></li>
+            <li><span class="rambu wajib" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        
+        
+        
+        <circle cx="50" cy="50" r="47" class="r-isi"/>
+        <svg class="r-gambar" x="25" y="25" width="50" height="50"><use href="/rambu.svg#pakaian"/></svg>
+        
+    </svg>
+</span><p><b>Baju sopan di kampung dan tempat ibadah.</b> Lutut dan bahu tertutup.</p></li>
+            <li><span class="rambu wajib" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        
+        
+        
+        <circle cx="50" cy="50" r="47" class="r-isi"/>
+        <svg class="r-gambar" x="25" y="25" width="50" height="50"><use href="/rambu.svg#uang"/></svg>
+        
+    </svg>
+</span><p><b>Bawa uang tunai.</b> Parkir, toilet, dan warung kecil jarang terima kartu.</p></li>
+        </ul>
+    </section>
+</main>
+
+<footer class="kaki">
+    <div class="marka" aria-hidden="true"></div>
+    <div class="wadah kaki-isi">
+        <div class="kaki-papan">
+            <p class="papan-judul">Kirim tanggal dan jumlah orang, kami balas dengan rute dan harganya.</p>
+            <a class="papan-arah" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>
+                <span>WhatsApp</span>
+                <svg class="kanan" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
+            </a>
+        </div>
+        <div class="kaki-kolom">
+            <a href="/wisata">Wisata</a>
+            <a href="/paket">Paket</a>
+            <a href="index.html#rencana">Susun rencana</a>
+            <a href="/oleh-oleh">Makan dan oleh-oleh</a>
+            <a href="/kontak">Kontak</a>
+        </div>
+        <div class="kaki-kolom">
+            
+            
+            
+            <a href="/kredit-foto">Kredit foto dan peta</a>
+            <span>&copy; <span>2026</span> <span>Tour de Lombok</span></span>
+        </div>
+    </div>
+</footer>
+<div class="bawah-hp">
+    <a href="index.html#rencana">Rencanaku <b data-jumlah-rencana>0</b></a>
+    <a class="hijau" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Tanya di WhatsApp
+    </a>
+</div>
+<script type="application/json" id="matriks">{"aan|benang":[55,70],"aan|mataram":[54,60],"aan|mawun":[18,35],"aan|narmada":[47,55],"aan|pink":[52,90],"aan|rinjani":[100,110],"aan|sade":[15,25],"aan|selong":[28,50],"aan|sembalun":[97,105],"aan|senaru":[129,135],"aan|senggigi":[67,75],"aan|sukarara":[32,40],"aan|tawun":[72,80],"bandara|aan":[26,40],"bandara|bangsal":[60,70],"bandara|benang":[33,55],"bandara|kuta":[24,35],"bandara|lembar":[33,40],"bandara|mataram":[35,45],"bandara|mawun":[29,45],"bandara|narmada":[24,35],"bandara|pink":[49,80],"bandara|rinjani":[81,85],"bandara|sade":[15,20],"bandara|selong":[24,50],"bandara|sembalun":[79,85],"bandara|senaru":[111,115],"bandara|senggigi":[47,60],"bandara|sukarara":[12,20],"bandara|tawun":[53,65],"bangsal|aan":[77,85],"bangsal|benang":[57,65],"bangsal|kuta":[74,80],"bangsal|mataram":[25,30],"bangsal|mawun":[73,90],"bangsal|narmada":[37,40],"bangsal|pink":[100,130],"bangsal|rinjani":[77,75],"bangsal|sade":[66,65],"bangsal|selong":[70,90],"bangsal|sembalun":[78,70],"bangsal|senaru":[61,65],"bangsal|senggigi":[25,25],"bangsal|sukarara":[49,55],"bangsal|tawun":[69,75],"benang|mataram":[35,40],"benang|narmada":[21,30],"benang|sade":[43,55],"benang|senggigi":[47,55],"benang|sukarara":[32,45],"benang|tawun":[69,80],"kuta|aan":[8,15],"kuta|benang":[51,65],"kuta|mataram":[51,50],"kuta|mawun":[11,20],"kuta|narmada":[43,45],"kuta|pink":[53,90],"kuta|rinjani":[104,105],"kuta|sade":[8,15],"kuta|selong":[20,40],"kuta|sembalun":[101,100],"kuta|senaru":[133,135],"kuta|senggigi":[63,65],"kuta|sukarara":[28,30],"kuta|tawun":[68,70],"lembar|aan":[52,55],"lembar|bangsal":[49,55],"lembar|benang":[50,55],"lembar|kuta":[49,50],"lembar|mataram":[24,25],"lembar|mawun":[48,60],"lembar|narmada":[29,25],"lembar|pink":[81,105],"lembar|rinjani":[106,100],"lembar|sade":[41,35],"lembar|selong":[27,50],"lembar|sembalun":[103,100],"lembar|senaru":[107,110],"lembar|senggigi":[36,40],"lembar|sukarara":[23,25],"lembar|tawun":[21,30],"mataram|narmada":[13,15],"mataram|senggigi":[14,20],"mawun|benang":[51,75],"mawun|mataram":[50,60],"mawun|narmada":[43,55],"mawun|pink":[71,105],"mawun|rinjani":[103,115],"mawun|sade":[14,25],"mawun|sembalun":[100,115],"mawun|senaru":[133,145],"mawun|senggigi":[63,75],"mawun|sukarara":[28,40],"mawun|tawun":[49,75],"narmada|senggigi":[26,30],"pink|benang":[64,105],"pink|mataram":[77,100],"pink|narmada":[65,95],"pink|sade":[57,80],"pink|senaru":[122,150],"pink|senggigi":[89,120],"pink|sukarara":[55,80],"pink|tawun":[100,125],"rinjani|benang":[67,85],"rinjani|mataram":[92,85],"rinjani|narmada":[78,75],"rinjani|pink":[93,120],"rinjani|sade":[95,95],"rinjani|sembalun":[3,5],"rinjani|senaru":[31,35],"rinjani|senggigi":[100,90],"rinjani|sukarara":[82,85],"rinjani|tawun":[126,125],"sade|mataram":[43,40],"sade|narmada":[35,35],"sade|senggigi":[55,55],"sade|sukarara":[20,20],"sade|tawun":[60,60],"selong|benang":[50,75],"selong|mataram":[47,65],"selong|mawun":[11,20],"selong|narmada":[42,60],"selong|pink":[74,115],"selong|rinjani":[102,120],"selong|sade":[24,40],"selong|sembalun":[99,115],"selong|senaru":[130,150],"selong|senggigi":[59,80],"selong|sukarara":[26,45],"selong|tawun":[36,60],"sembalun|benang":[64,80],"sembalun|mataram":[89,85],"sembalun|narmada":[75,70],"sembalun|pink":[90,115],"sembalun|sade":[93,90],"sembalun|senaru":[32,35],"sembalun|senggigi":[100,90],"sembalun|sukarara":[79,80],"sembalun|tawun":[123,120],"senaru|benang":[97,115],"senaru|mataram":[84,85],"senaru|narmada":[95,95],"senaru|sade":[125,125],"senaru|senggigi":[83,80],"senaru|sukarara":[107,110],"senaru|tawun":[127,135],"sukarara|mataram":[25,30],"sukarara|narmada":[14,20],"sukarara|senggigi":[37,45],"sukarara|tawun":[42,50],"tawun|mataram":[44,50],"tawun|narmada":[49,50],"tawun|senggigi":[56,65]}</script>
+<script type="module" src="/js/peta.js?v=1"></script>
+</body>
+</html>
