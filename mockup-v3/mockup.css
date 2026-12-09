@@ -73,3 +73,91 @@
     .pesan-kotak .rambu { width: 58px; }
     .laut-kecil .susun-total b { font-size: 60px; }
 }
+
+/* ---------- Hero gaya v1, papan hijau beranimasi ---------- */
+.hv { --hv-hijau: #0a6537; --hv-benang: #e2ab33; --hv-basal: #1d1b18; --hv-serif: "Young Serif", Georgia, serif;
+    --ease-out: cubic-bezier(.23, 1, .32, 1);
+    position: relative; min-height: min(100svh, 940px); display: grid; color: #fff; background: var(--hv-basal); overflow: hidden; }
+.hv-foto { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; object-position: 60% 62%; background: #79b4dd; }
+.hv::after { content: ""; position: absolute; inset: 0; background: linear-gradient(180deg, rgb(15 14 12 / 0) 38%, rgb(15 14 12 / .62) 100%); pointer-events: none; }
+.hv-ket { position: absolute; z-index: 2; right: var(--tepi); top: 96px; writing-mode: vertical-rl; font-size: 12.5px; letter-spacing: .04em; color: rgb(255 255 255 / .78); }
+.hv-isi { position: relative; z-index: 2; align-self: end; display: grid; grid-template-columns: minmax(0, 1fr) 360px; align-items: end; gap: 48px; padding-bottom: 56px; }
+.hv h1 { font-family: var(--hv-serif); font-weight: 400; font-size: clamp(3.1rem, 7.4vw, 6.4rem); line-height: .96; letter-spacing: -.012em; max-width: 10ch; text-wrap: balance; text-shadow: 0 2px 24px rgb(0 0 0 / .25); }
+.hv-kata { margin-top: 22px; max-width: 46ch; font-size: 19px; line-height: 1.5; color: rgb(255 255 255 / .92); }
+.hv-aksi { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px; margin-top: 28px; }
+.hv-wa { display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; border-radius: 6px; background: var(--hv-hijau); color: #fff; font-weight: 700; font-size: 16px; text-decoration: none; transition: background-color .25s var(--ease-out); }
+.hv-wa svg { width: 20px; height: 20px; fill: currentColor; flex: none; }
+.hv-wa:hover { background: #075a30; }
+.hv-link { color: #fff; font-weight: 700; text-decoration: underline; text-decoration-thickness: 1.5px; text-underline-offset: 5px; text-decoration-color: var(--hv-benang); }
+
+.hv-papan { color: #fff; background: var(--hv-hijau); border-radius: 10px; padding: 6px; box-shadow: 0 18px 40px -12px rgb(0 0 0 / .45); transform-origin: 50% 0; }
+.hv-papan-dalam { border: 2.5px solid #fff; border-radius: 6px; padding: 18px 20px 10px; }
+.hv-papan h2 { font-size: 21px; font-weight: 800; line-height: 1.2; letter-spacing: 0; }
+.hv-asal { display: flex; align-items: center; gap: 10px; margin: 10px 0 8px; font-size: 14px; font-weight: 600; }
+.hv-asal select { appearance: none; border: 0; border-radius: 4px; padding: 6px 30px 6px 10px; background: #fff url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='10' height='6'%3E%3Cpath d='M0 0h10L5 6z' fill='%231d1b18'/%3E%3C/svg%3E") no-repeat right 10px center; color: var(--hv-basal); font-weight: 700; font-size: 14px; cursor: pointer; max-width: none; }
+.hv-papan ul { list-style: none; margin: 0; padding: 0; }
+.hv-papan li + li { border-top: 1.5px solid rgb(255 255 255 / .35); }
+.hv-papan li a { display: grid; grid-template-columns: 22px 1fr auto; align-items: center; gap: 12px; padding: 9px 0; text-decoration: none; font-weight: 700; font-size: 18px; line-height: 1.3; color: #fff; }
+.hv-papan li a:hover .hv-nama, .hv-papan li a:focus-visible .hv-nama { text-decoration: underline; text-underline-offset: 4px; }
+.hv-papan .plat-panah { width: 20px; height: 20px; margin: 0; fill: currentColor; transform: rotate(var(--putar, 0deg)); transition: transform .7s var(--ease-out); }
+.hv-km { font-size: 18px; font-variant-numeric: tabular-nums; }
+.hv-km b { font-weight: 700; }
+.hv-km small { font-size: 13px; font-weight: 600; opacity: .85; }
+.hv .hv-papan a:focus-visible, .hv-asal select:focus-visible { outline: 3px solid var(--hv-benang); outline-offset: 3px; }
+
+.hv-hp { display: none; }
+
+/* Header transparan di atas foto (hanya beranda) */
+.atas.atas-foto { position: absolute; inset: 0 0 auto; background: none; border: 0; color: #fff; view-transition-name: none; }
+.atas-foto::before { content: ""; position: absolute; inset: 0 0 -60px; background: linear-gradient(rgb(15 14 12 / .55), rgb(15 14 12 / 0)); pointer-events: none; }
+.atas-foto .atas-isi { position: relative; }
+.atas-foto a { color: #fff; }
+.atas-foto .menu a:hover, .atas-foto .ke-rencana:hover { border-color: rgb(255 255 255 / .6); }
+.atas-foto .merek { padding: 0; background: none; box-shadow: none; font-family: "Young Serif", Georgia, serif; font-weight: 400; font-size: 23px; letter-spacing: -.01em; }
+.atas-foto .merek svg { display: none; }
+.atas-foto .atas-wa { background: #0a6537; box-shadow: none; border: 0; border-radius: 6px; }
+.atas-foto .atas-wa:hover { background: #075a30; }
+
+@media (max-width: 1080px) {
+    .hv-isi { grid-template-columns: minmax(0, 1fr) 320px; gap: 32px; }
+}
+@media (max-width: 900px) {
+    .atas.atas-foto { position: absolute; }
+    .atas-foto .menu { border-top: 1px solid rgb(255 255 255 / .25); padding: 4px 0 6px; }
+    .atas-foto .merek { font-size: 20px; }
+}
+@media (max-width: 760px) {
+    .hv { min-height: 0; }
+    .hv-foto { height: 64svh; object-position: 64% 60%; }
+    .hv::after { height: 64svh; }
+    .hv-isi { grid-template-columns: 1fr; gap: 0; padding-bottom: 0; align-self: start; padding-top: calc(64svh - 210px); }
+    .hv h1 { font-size: 3.05rem; padding-bottom: 26px; }
+    .hv-kata, .hv-aksi { display: none; }
+    .hv-papan { margin-inline: -8px; }
+    .hv-ket { top: calc(64svh - 26px); right: var(--tepi); left: var(--tepi); writing-mode: horizontal-tb; font-size: 11.5px; text-align: right; }
+    .hv-hp { display: block; position: relative; z-index: 2; background: var(--hv-basal, #1d1b18); color: #e9e5dc; padding: 22px var(--tepi) 30px; margin-top: -1px; }
+    .hv-hp p { font-size: 16.5px; }
+    .hv-hp .hv-link { display: inline-block; margin-top: 14px; }
+}
+
+/* Gerak: papan digantung (transform + opacity saja), lalu baris masuk satu per satu */
+@media (prefers-reduced-motion: no-preference) {
+    .hv-foto { animation: hv-datang 1.6s var(--ease-out) both; }
+    .hv h1 { animation: hv-naik 1s .15s var(--ease-out) both; }
+    .hv-papan { animation: hv-gantung 650ms .45s both; }
+    .hv-papan [data-urut] { animation: hv-baris 360ms var(--ease-out) both; animation-delay: calc(800ms + var(--i) * 70ms); }
+    @keyframes hv-datang { from { transform: scale(1.06); } }
+    @keyframes hv-naik { from { opacity: 0; transform: translateY(18px); } }
+    @keyframes hv-gantung {
+        0%   { opacity: 0; transform: translateY(-34px) rotate(-3.5deg); animation-timing-function: var(--ease-out); }
+        30%  { opacity: 1; }
+        55%  { opacity: 1; transform: translateY(4px) rotate(1.4deg); animation-timing-function: var(--ease-out); }
+        80%  { transform: translateY(-1px) rotate(-.5deg); animation-timing-function: var(--ease-out); }
+        100% { opacity: 1; transform: none; }
+    }
+    @keyframes hv-baris { from { opacity: 0; transform: translateX(-10px); } }
+    @media (hover: hover) and (pointer: fine) {
+        .hv-papan li a { transition: transform .2s var(--ease-out); }
+        .hv-papan li a:hover, .hv-papan li a:focus-visible { transform: translateX(4px); }
+    }
+}

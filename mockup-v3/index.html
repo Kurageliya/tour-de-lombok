@@ -14,11 +14,14 @@
     <link rel="icon" href="/favicon.svg" type="image/svg+xml">
     <link rel="preload" href="/font/overpass.woff2" as="font" type="font/woff2" crossorigin>
     <link rel="stylesheet" href="/css/gaya.css?v=1">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Young+Serif&display=swap">
     <link rel="stylesheet" href="mockup.css">
     <script src="/js/situs.js?v=1" defer></script>
 </head>
 <body data-dasar="/" data-wa="https://wa.me/" data-nama="Tour de Lombok">
-<header class="atas">
+<header class="atas atas-foto">
     <div class="wadah atas-isi">
         <a class="merek" href="index.html" aria-label="Tour de Lombok, ke beranda">
             <svg aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
@@ -39,17 +42,24 @@
 
 <main>
     <!-- Papan jalan -->
-    <section class="hero">
-        <div class="hero-foto">
-            <img src="/foto/jalan-bayan-1600.webp" srcset="/foto/jalan-bayan-800.webp 800w, /foto/jalan-bayan-1600.webp 1600w, /foto/jalan-bayan-2400.webp 2400w" sizes="100vw"
-                 alt="Jalan raya di Bayan, Lombok Utara, dengan pohon kelapa dan Gunung Rinjani di ujungnya" fetchpriority="high">
-        </div>
-        <div class="wadah hero-isi">
-            <div class="tiang">
-                <div class="papan">
-                    <h1>Mau ke mana di Lombok?</h1>
-                    <label class="asal">Jarak dari
-                        <select data-asal>
+    <section class="hv">
+        <img class="hv-foto" src="/foto/jalan-bayan-1600.webp" srcset="/foto/jalan-bayan-800.webp 800w, /foto/jalan-bayan-1600.webp 1600w, /foto/jalan-bayan-2400.webp 2400w" sizes="100vw"
+             alt="Jalan raya di Bayan, Lombok Utara, dengan pohon kelapa dan Gunung Rinjani di ujungnya" fetchpriority="high">
+        <p class="hv-ket">Jalan raya Bayan, Lombok Utara. Rinjani di ujungnya.</p>
+        <div class="wadah hv-isi">
+            <div class="hv-kiri">
+                <h1>Mau ke mana di Lombok?</h1>
+                <p class="hv-kata">Lihat tempat wisata dan jarak aslinya lewat jalan, susun rute sendiri di peta, lalu kirim ke kami lewat WhatsApp.</p>
+                <div class="hv-aksi">
+                    <a class="hv-wa" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener"><svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>Tanya lewat WhatsApp</a>
+                    <a class="hv-link" href="#rencana">Susun rute di peta</a>
+                </div>
+            </div>
+            <div class="hv-papan">
+                <div class="hv-papan-dalam">
+                    <h2 data-urut style="--i:0">Jarak lewat jalan</h2>
+                    <label class="hv-asal" data-urut style="--i:1">dari
+                        <select data-asal aria-label="Jarak dari">
                             <option value="bandara">Bandara Lombok</option>
                             <option value="mataram">Mataram</option>
                             <option value="senggigi">Senggigi</option>
@@ -59,57 +69,21 @@
                         </select>
                     </label>
                     <ul>
-                        
-                            <li>
-                                <a href="wisata-detail.html" data-titik="aan">
-                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                                    <span class="papan-nama">Tanjung Aan</span>
-                                    <span class="papan-km"><b data-km>26</b> km</span>
-                                </a>
-                            </li>
-                        
-                            <li>
-                                <a href="wisata-detail.html" data-titik="sade">
-                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                                    <span class="papan-nama">Desa Sade</span>
-                                    <span class="papan-km"><b data-km>15</b> km</span>
-                                </a>
-                            </li>
-                        
-                            <li>
-                                <a href="wisata-detail.html" data-titik="senggigi">
-                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                                    <span class="papan-nama">Senggigi</span>
-                                    <span class="papan-km"><b data-km>47</b> km</span>
-                                </a>
-                            </li>
-                        
-                            <li>
-                                <a href="wisata-detail.html" data-titik="bangsal">
-                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                                    <span class="papan-nama">Gili Trawangan</span>
-                                    <span class="papan-km"><b data-km>60</b> km</span>
-                                </a>
-                            </li>
-                        
-                            <li>
-                                <a href="wisata-detail.html" data-titik="sembalun">
-                                    <svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                                    <span class="papan-nama">Sembalun</span>
-                                    <span class="papan-km"><b data-km>79</b> km</span>
-                                </a>
-                            </li>
-                        
+                        <li data-urut style="--i:2"><a href="wisata-detail.html" data-titik="aan"><svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg><span class="hv-nama">Tanjung Aan</span><span class="hv-km"><b data-km>26</b> <small>km</small></span></a></li>
+                        <li data-urut style="--i:3"><a href="wisata-detail.html" data-titik="sade"><svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg><span class="hv-nama">Desa Sade</span><span class="hv-km"><b data-km>15</b> <small>km</small></span></a></li>
+                        <li data-urut style="--i:4"><a href="wisata-detail.html" data-titik="senggigi"><svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg><span class="hv-nama">Senggigi</span><span class="hv-km"><b data-km>47</b> <small>km</small></span></a></li>
+                        <li data-urut style="--i:5"><a href="wisata-detail.html" data-titik="bangsal"><svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg><span class="hv-nama">Gili Trawangan</span><span class="hv-km"><b data-km>60</b> <small>km</small></span></a></li>
+                        <li data-urut style="--i:6"><a href="wisata-detail.html" data-titik="sembalun"><svg class="plat-panah" aria-hidden="true"><use href="/rambu.svg#panah"/></svg><span class="hv-nama">Sembalun</span><span class="hv-km"><b data-km>79</b> <small>km</small></span></a></li>
                     </ul>
                 </div>
-                <a class="papan-arah" href="https://wa.me/?text=Halo%20Tour%20de%20Lombok%2C%20saya%20mau%20tanya%20soal%20trip%20di%20Lombok." target="_blank" rel="noopener">
-                    <svg aria-hidden="true"><use href="/rambu.svg#wa"/></svg>
-                    <span>Tanya lewat WhatsApp</span>
-                    <svg class="kanan" aria-hidden="true"><use href="/rambu.svg#panah"/></svg>
-                </a>
             </div>
         </div>
     </section>
+    <div class="hv-hp">
+        <p>Lihat tempat wisata dan jarak aslinya lewat jalan, susun rute sendiri di peta, lalu kirim ke kami lewat WhatsApp.</p>
+        <a class="hv-link" href="#rencana">Susun rute di peta</a>
+    </div>
+
 
     <!-- Wisata -->
     <section class="wadah bagian">
@@ -465,5 +439,6 @@
 </div>
 <script type="application/json" id="matriks">{"aan|benang":[55,70],"aan|mataram":[54,60],"aan|mawun":[18,35],"aan|narmada":[47,55],"aan|pink":[52,90],"aan|rinjani":[100,110],"aan|sade":[15,25],"aan|selong":[28,50],"aan|sembalun":[97,105],"aan|senaru":[129,135],"aan|senggigi":[67,75],"aan|sukarara":[32,40],"aan|tawun":[72,80],"bandara|aan":[26,40],"bandara|bangsal":[60,70],"bandara|benang":[33,55],"bandara|kuta":[24,35],"bandara|lembar":[33,40],"bandara|mataram":[35,45],"bandara|mawun":[29,45],"bandara|narmada":[24,35],"bandara|pink":[49,80],"bandara|rinjani":[81,85],"bandara|sade":[15,20],"bandara|selong":[24,50],"bandara|sembalun":[79,85],"bandara|senaru":[111,115],"bandara|senggigi":[47,60],"bandara|sukarara":[12,20],"bandara|tawun":[53,65],"bangsal|aan":[77,85],"bangsal|benang":[57,65],"bangsal|kuta":[74,80],"bangsal|mataram":[25,30],"bangsal|mawun":[73,90],"bangsal|narmada":[37,40],"bangsal|pink":[100,130],"bangsal|rinjani":[77,75],"bangsal|sade":[66,65],"bangsal|selong":[70,90],"bangsal|sembalun":[78,70],"bangsal|senaru":[61,65],"bangsal|senggigi":[25,25],"bangsal|sukarara":[49,55],"bangsal|tawun":[69,75],"benang|mataram":[35,40],"benang|narmada":[21,30],"benang|sade":[43,55],"benang|senggigi":[47,55],"benang|sukarara":[32,45],"benang|tawun":[69,80],"kuta|aan":[8,15],"kuta|benang":[51,65],"kuta|mataram":[51,50],"kuta|mawun":[11,20],"kuta|narmada":[43,45],"kuta|pink":[53,90],"kuta|rinjani":[104,105],"kuta|sade":[8,15],"kuta|selong":[20,40],"kuta|sembalun":[101,100],"kuta|senaru":[133,135],"kuta|senggigi":[63,65],"kuta|sukarara":[28,30],"kuta|tawun":[68,70],"lembar|aan":[52,55],"lembar|bangsal":[49,55],"lembar|benang":[50,55],"lembar|kuta":[49,50],"lembar|mataram":[24,25],"lembar|mawun":[48,60],"lembar|narmada":[29,25],"lembar|pink":[81,105],"lembar|rinjani":[106,100],"lembar|sade":[41,35],"lembar|selong":[27,50],"lembar|sembalun":[103,100],"lembar|senaru":[107,110],"lembar|senggigi":[36,40],"lembar|sukarara":[23,25],"lembar|tawun":[21,30],"mataram|narmada":[13,15],"mataram|senggigi":[14,20],"mawun|benang":[51,75],"mawun|mataram":[50,60],"mawun|narmada":[43,55],"mawun|pink":[71,105],"mawun|rinjani":[103,115],"mawun|sade":[14,25],"mawun|sembalun":[100,115],"mawun|senaru":[133,145],"mawun|senggigi":[63,75],"mawun|sukarara":[28,40],"mawun|tawun":[49,75],"narmada|senggigi":[26,30],"pink|benang":[64,105],"pink|mataram":[77,100],"pink|narmada":[65,95],"pink|sade":[57,80],"pink|senaru":[122,150],"pink|senggigi":[89,120],"pink|sukarara":[55,80],"pink|tawun":[100,125],"rinjani|benang":[67,85],"rinjani|mataram":[92,85],"rinjani|narmada":[78,75],"rinjani|pink":[93,120],"rinjani|sade":[95,95],"rinjani|sembalun":[3,5],"rinjani|senaru":[31,35],"rinjani|senggigi":[100,90],"rinjani|sukarara":[82,85],"rinjani|tawun":[126,125],"sade|mataram":[43,40],"sade|narmada":[35,35],"sade|senggigi":[55,55],"sade|sukarara":[20,20],"sade|tawun":[60,60],"selong|benang":[50,75],"selong|mataram":[47,65],"selong|mawun":[11,20],"selong|narmada":[42,60],"selong|pink":[74,115],"selong|rinjani":[102,120],"selong|sade":[24,40],"selong|sembalun":[99,115],"selong|senaru":[130,150],"selong|senggigi":[59,80],"selong|sukarara":[26,45],"selong|tawun":[36,60],"sembalun|benang":[64,80],"sembalun|mataram":[89,85],"sembalun|narmada":[75,70],"sembalun|pink":[90,115],"sembalun|sade":[93,90],"sembalun|senaru":[32,35],"sembalun|senggigi":[100,90],"sembalun|sukarara":[79,80],"sembalun|tawun":[123,120],"senaru|benang":[97,115],"senaru|mataram":[84,85],"senaru|narmada":[95,95],"senaru|sade":[125,125],"senaru|senggigi":[83,80],"senaru|sukarara":[107,110],"senaru|tawun":[127,135],"sukarara|mataram":[25,30],"sukarara|narmada":[14,20],"sukarara|senggigi":[37,45],"sukarara|tawun":[42,50],"tawun|mataram":[44,50],"tawun|narmada":[49,50],"tawun|senggigi":[56,65]}</script>
 <script type="module" src="/js/peta.js?v=1"></script>
+<script src="hero.js"></script>
 </body>
 </html>
