@@ -1,0 +1,337 @@
+[
+  {
+    "id": 5, "slug": "kuta-mandalika", "nama": "Kuta Mandalika", "pendek": "Kuta Mandalika",
+    "wilayah": "Selatan", "jenis": "Pantai", "titik": "kuta", "laut": null, "kapal": 0,
+    "lokasi": "Pujut, Lombok Tengah",
+    "ringkas": "Pantai, bukit Seger, dan sirkuit MotoGP dalam satu kawasan.",
+    "cerita": [
+      "Kuta di Lombok lebih sepi dari Kuta Bali, dan jarak antar pantainya dekat. Dari bandara cuma setengah jam lebih sedikit, jadi banyak tamu yang langsung ke sini begitu turun pesawat.",
+      "Bukit Seger ada di timur sirkuit. Naiknya sepuluh menit, dari atas kelihatan teluk di dua sisi. Di pantai bawahnya warga berkumpul tiap Februari atau Maret untuk Bau Nyale, menangkap cacing laut sebelum subuh."
+    ],
+    "kegiatan": ["Jalan kaki ke Bukit Seger", "Lihat Sirkuit Mandalika dari luar atau ikut tur kalau sedang dibuka", "Makan ikan bakar di Kuta"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola"],
+    "waktu": "Pagi sebelum jam 10, atau sore", "lama": "2 sampai 3 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "ombak", "teks": "Di sisi Seger arusnya kencang. Berenang di sisi Kuta saja." }],
+    "foto": [
+      { "file": "kuta-1", "alt": "Pantai Seger dengan air jernih dan bukit hijau di belakangnya", "fokus": null },
+      { "file": "kuta-2", "alt": "Tikungan 10 Sirkuit Mandalika dengan laut dan bukit di belakang", "fokus": "50% 70%" },
+      { "file": "kuta-3", "alt": "Mobil melintas di gerbang Welcome to Mandalika", "fokus": null }
+    ]
+  },
+  {
+    "id": 1, "slug": "tanjung-aan", "nama": "Tanjung Aan dan Bukit Merese", "pendek": "Tanjung Aan",
+    "wilayah": "Selatan", "jenis": "Pantai", "titik": "aan", "laut": null, "kapal": 0,
+    "lokasi": "Pujut, Lombok Tengah",
+    "ringkas": "Teluk dengan dua jenis pasir, dan bukit sabana untuk menunggu matahari turun.",
+    "cerita": [
+      "Pasir di Tanjung Aan ada dua macam. Di satu sisi halus seperti tepung, di sisi lain bulat kecil seperti merica. Teluknya terlindung, jadi airnya tenang hampir sepanjang tahun.",
+      "Bukit Merese tepat di sebelahnya. Jalannya landai, 15 menit sudah di puncak. Sore hari kerbau dan sapi warga masih merumput di situ."
+    ],
+    "kegiatan": ["Berenang di sisi teluk", "Naik perahu ke Batu Payung", "Sunset di Bukit Merese"],
+    "fasilitas": ["parkir", "toilet", "makan"],
+    "waktu": "Pantai jam 8 sampai 11, bukit mulai jam 16.30", "lama": "3 jam",
+    "catatan": [
+      { "jenis": "awas", "rambu": "gelap", "teks": "Di bukit tidak ada lampu. Bawa senter kalau turun setelah magrib." },
+      { "jenis": "jangan", "rambu": "ambil", "teks": "Pasir mericanya jangan dibawa pulang." }
+    ],
+    "foto": [
+      { "file": "aan-1", "alt": "Teluk Tanjung Aan pagi hari dilihat dari Bukit Merese, Gunung Rinjani di kejauhan", "fokus": "50% 60%" },
+      { "file": "aan-2", "alt": "Pasir putih Tanjung Aan", "fokus": "50% 80%" },
+      { "file": "aan-3", "alt": "Kawanan sapi berjalan di pasir Tanjung Aan", "fokus": "50% 85%" },
+      { "file": "aan-4", "alt": "Perahu cadik di Tanjung Aan", "fokus": null }
+    ]
+  },
+  {
+    "id": 6, "slug": "selong-belanak", "nama": "Selong Belanak", "pendek": "Selong Belanak",
+    "wilayah": "Selatan", "jenis": "Pantai", "titik": "selong", "laut": null, "kapal": 0,
+    "lokasi": "Praya Barat, Lombok Tengah",
+    "ringkas": "Pantai landai tempat orang belajar selancar pertama kali.",
+    "cerita": [
+      "Dasar lautnya pasir dan landainya panjang, jadi kalau jatuh dari papan tidak kena karang. Papan dan pelatih bisa disewa di pinggir pantai.",
+      "Menjelang sore gembala menggiring kerbau lewat pasir. Tidak ada jadwalnya, tapi kalau kebetulan lewat, itu foto terbaik hari itu."
+    ],
+    "kegiatan": ["Belajar selancar", "Duduk di warung sambil nunggu sunset", "Foto perahu nelayan"],
+    "fasilitas": ["parkir", "toilet", "makan", "selancar"],
+    "waktu": "Pagi untuk selancar, sore untuk sunset", "lama": "2 sampai 4 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "matahari", "teks": "Peneduh sedikit. Pakai topi dan tabir surya yang aman untuk karang." }],
+    "foto": [
+      { "file": "selong-1", "alt": "Perahu nelayan di pasir putih Selong Belanak", "fokus": "50% 65%" },
+      { "file": "selong-2", "alt": "Gembala menggiring kerbau di Pantai Selong Belanak saat sore", "fokus": "60% 70%" },
+      { "file": "selong-3", "alt": "Teluk Selong Belanak dilihat dari bukit", "fokus": null }
+    ]
+  },
+  {
+    "id": 7, "slug": "pantai-mawun", "nama": "Pantai Mawun", "pendek": "Mawun",
+    "wilayah": "Selatan", "jenis": "Pantai", "titik": "mawun", "laut": null, "kapal": 0,
+    "lokasi": "Pujut, Lombok Tengah",
+    "ringkas": "Teluk tapal kuda di antara Kuta dan Selong Belanak, biasanya sepi.",
+    "cerita": [
+      "Bentuknya setengah lingkaran, diapit dua bukit. Karena mulutnya sempit, ombak besar pecah di luar dan bagian tengahnya tenang.",
+      "Tidak banyak bangunan di sini. Beberapa warung kelapa, pohon untuk berteduh, sisanya pasir."
+    ],
+    "kegiatan": ["Berenang di tengah teluk", "Minum kelapa muda", "Istirahat di antara dua pantai lain"],
+    "fasilitas": ["parkir", "toilet", "makan"],
+    "waktu": "Jam 9 sampai 15", "lama": "1 sampai 2 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "ombak", "teks": "Bibir pantainya curam. Anak kecil jangan dilepas sendirian." }],
+    "foto": [
+      { "file": "mawun-1", "alt": "Pantai Mawun dengan bukit hijau di ujung teluk", "fokus": null },
+      { "file": "mawun-2", "alt": "Teluk Mawun dilihat dari bawah pohon", "fokus": null }
+    ]
+  },
+  {
+    "id": 4, "slug": "gili-trawangan", "nama": "Gili Trawangan", "pendek": "Gili Trawangan",
+    "wilayah": "Gili", "jenis": "Pulau", "titik": "bangsal", "laut": "gilit", "kapal": 30,
+    "lokasi": "Pemenang, Lombok Utara",
+    "ringkas": "Gili yang paling ramai. Tidak ada motor, kelilingnya pakai sepeda.",
+    "cerita": [
+      "Di pulau ini tidak ada kendaraan bermotor. Yang ada sepeda dan cidomo. Mengelilingi pulau dengan sepeda sekitar satu setengah jam, lebih lama kalau pasirnya dalam.",
+      "Siang hari orang turun ke air mencari penyu di sisi timur laut. Sore pindah ke sisi barat, matahari tenggelam di balik Gunung Agung."
+    ],
+    "kegiatan": ["Snorkeling mencari penyu", "Keliling pulau naik sepeda", "Sunset di sisi barat"],
+    "fasilitas": ["toilet", "makan", "mushola", "kapal", "sepeda", "snorkel"],
+    "waktu": "Seharian, atau menginap semalam", "lama": "Minimal 4 jam",
+    "catatan": [{ "jenis": "jangan", "rambu": "sentuh", "teks": "Jangan menyentuh penyu atau berdiri di atas karang." }],
+    "foto": [
+      { "file": "gilit-4", "alt": "Air biru jernih dan pantai Gili Trawangan", "fokus": null },
+      { "file": "gilit-3", "alt": "Penyu berenang di perairan Gili Trawangan", "fokus": null },
+      { "file": "gilit-2", "alt": "Orang menunggu matahari terbenam di Gili Trawangan", "fokus": null },
+      { "file": "gilit-1", "alt": "Pantai Gili Trawangan dengan Gunung Rinjani di seberang", "fokus": null }
+    ]
+  },
+  {
+    "id": 8, "slug": "gili-meno", "nama": "Gili Meno", "pendek": "Gili Meno",
+    "wilayah": "Gili", "jenis": "Pulau", "titik": "bangsal", "laut": "meno", "kapal": 25,
+    "lokasi": "Pemenang, Lombok Utara",
+    "ringkas": "Gili paling sepi, dengan 48 patung di dasar lautnya.",
+    "cerita": [
+      "Patung Nest ada di kedalaman sekitar empat meter. Empat puluh delapan sosok ukuran manusia berdiri dan berbaring melingkar, buatan Jason deCaires Taylor tahun 2017. Cukup snorkeling, tidak perlu menyelam.",
+      "Di tengah pulau ada danau air asin. Penginapannya sedikit, jadi malam hari di sini benar-benar sunyi."
+    ],
+    "kegiatan": ["Snorkeling di Nest", "Jalan kaki keliling pulau", "Lihat danau air asin"],
+    "fasilitas": ["toilet", "makan", "kapal", "snorkel"],
+    "waktu": "Jam 8 sampai 10, sebelum kapal lain datang", "lama": "2 sampai 3 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "ombak", "teks": "Arus di sekitar Nest bisa kencang. Ikuti kapten kapal, pakai pelampung." }],
+    "foto": [
+      { "file": "meno-1", "alt": "Patung Nest di dasar laut Gili Meno", "fokus": "50% 55%" },
+      { "file": "meno-2", "alt": "Gili Trawangan, Gili Meno, dan Gili Air dari udara", "fokus": "50% 80%" },
+      { "file": "meno-3", "alt": "Kapal layar di perairan Gili dengan bukit Lombok di belakang", "fokus": null }
+    ]
+  },
+  {
+    "id": 9, "slug": "gili-air", "nama": "Gili Air", "pendek": "Gili Air",
+    "wilayah": "Gili", "jenis": "Pulau", "titik": "bangsal", "laut": "giliair", "kapal": 15,
+    "lokasi": "Pemenang, Lombok Utara",
+    "ringkas": "Gili terdekat dari Bangsal, kampungnya masih terasa.",
+    "cerita": [
+      "Dari Bangsal cuma 15 menit menyeberang. Gili Air ada di tengah-tengah: tidak seramai Trawangan, tidak sesepi Meno.",
+      "Kampung warga ada di tengah pulau, warung dan penginapan di pinggir. Keliling jalan kaki kira-kira dua jam kalau sambil berhenti."
+    ],
+    "kegiatan": ["Snorkeling di sisi timur", "Jalan kaki atau sepeda keliling pulau", "Makan siang di pinggir pantai"],
+    "fasilitas": ["toilet", "makan", "mushola", "kapal", "sepeda", "snorkel"],
+    "waktu": "Pagi sampai sore", "lama": "3 jam",
+    "catatan": [{ "jenis": "wajib", "rambu": "kapal", "teks": "Kapal umum terakhir dari pulau sore hari. Kami pesankan jam pulangnya dari awal." }],
+    "foto": [
+      { "file": "giliair-1", "alt": "Pantai timur Gili Air dengan pegunungan Lombok di seberang", "fokus": null },
+      { "file": "giliair-2", "alt": "Papan Selamat Datang di Gili Air di pinggir pantai", "fokus": null },
+      { "file": "giliair-3", "alt": "Air dangkal jernih di pantai Gili Air", "fokus": null }
+    ]
+  },
+  {
+    "id": 10, "slug": "gili-nanggu", "nama": "Gili Nanggu, Sudak, dan Kedis", "pendek": "Gili Nanggu",
+    "wilayah": "Gili", "jenis": "Pulau", "titik": "tawun", "laut": "nanggu", "kapal": 20,
+    "lokasi": "Sekotong, Lombok Barat",
+    "ringkas": "Tiga pulau kecil di barat daya, lebih sepi dari tiga Gili di utara.",
+    "cerita": [
+      "Berangkatnya dari pelabuhan Tawun di Sekotong. Nanggu untuk snorkeling, Sudak untuk makan siang ikan bakar, Kedis untuk foto karena pulaunya kecil sekali. Dikelilingi jalan kaki lima menit selesai.",
+      "Ikan di Nanggu jinak dan berkumpul dekat pantai, cocok untuk yang baru pertama kali pakai masker."
+    ],
+    "kegiatan": ["Snorkeling di Nanggu", "Makan ikan bakar di Sudak", "Mampir ke Kedis"],
+    "fasilitas": ["parkir", "toilet", "makan", "kapal", "snorkel"],
+    "waktu": "Pagi, laut lebih tenang", "lama": "Seharian",
+    "catatan": [{ "jenis": "jangan", "rambu": "sampah", "teks": "Jangan memberi makan ikan dengan roti, dan bawa kembali sampahmu." }],
+    "foto": [
+      { "file": "nanggu-1", "alt": "Perahu cadik bersandar di Gili Nanggu", "fokus": "50% 60%" },
+      { "file": "nanggu-2", "alt": "Snorkeling di antara ikan di Gili Nanggu", "fokus": null },
+      { "file": "nanggu-3", "alt": "Pemilik perahu di Sekotong", "fokus": null },
+      { "file": "nanggu-4", "alt": "Haluan perahu menuju Gili Nanggu", "fokus": null }
+    ]
+  },
+  {
+    "id": 3, "slug": "gunung-rinjani", "nama": "Gunung Rinjani", "pendek": "Rinjani",
+    "wilayah": "Utara", "jenis": "Gunung", "titik": "rinjani", "laut": null, "kapal": 0,
+    "lokasi": "Sembalun dan Senaru",
+    "ringkas": "3.726 meter, dengan danau Segara Anak di dalam kalderanya.",
+    "cerita": [
+      "Rinjani gunung api tertinggi kedua di Indonesia. Kebanyakan orang naik dari Sembalun karena jalurnya sabana terbuka dan lebih cepat ke puncak. Dari Senaru lebih teduh, lewat hutan.",
+      "Tidak semua orang harus ke puncak. Bermalam di Plawangan saja sudah dapat pemandangan danau dan kerucut Barujari."
+    ],
+    "kegiatan": ["Plawangan Sembalun 2 hari 1 malam", "Puncak dan Segara Anak 3 sampai 4 hari", "Plawangan Senaru 2 hari 1 malam"],
+    "fasilitas": ["parkir", "toilet", "daki"],
+    "waktu": "Biasanya April sampai Desember", "lama": "2 sampai 4 hari",
+    "catatan": [
+      { "jenis": "wajib", "rambu": "izin", "teks": "Tiket lewat aplikasi eRinjani dan kuotanya terbatas. Sejak 2026 satu pemandu paling banyak membawa empat pendaki." },
+      { "jenis": "awas", "rambu": "longsor", "teks": "Ditutup tiap awal tahun karena cuaca, dan bisa tutup mendadak. Tanya kami dulu sebelum beli tiket pesawat." }
+    ],
+    "foto": [
+      { "file": "rinjani-1", "alt": "Kaldera Rinjani, danau Segara Anak, dan kerucut Barujari", "fokus": "50% 60%" },
+      { "file": "rinjani-2", "alt": "Puncak Rinjani kena cahaya pagi, awan di bawahnya", "fokus": null },
+      { "file": "rinjani-3", "alt": "Danau Segara Anak dari puncak Rinjani", "fokus": null },
+      { "file": "rinjani-4", "alt": "Porter berjalan di sabana jalur Sembalun", "fokus": null }
+    ]
+  },
+  {
+    "id": 11, "slug": "sembalun", "nama": "Sembalun", "pendek": "Sembalun",
+    "wilayah": "Utara", "jenis": "Gunung", "titik": "sembalun", "laut": null, "kapal": 0,
+    "lokasi": "Sembalun, Lombok Timur",
+    "ringkas": "Lembah sawah dan kebun di kaki Rinjani, dinginnya beneran.",
+    "cerita": [
+      "Dari Bukit Selong, sawah dan kebun di bawah kelihatan seperti kain perca. Naiknya 15 menit lewat tangga, cocok kalau tidak mau mendaki lama.",
+      "Yang mau lebih, Bukit Pergasingan dua sampai tiga jam jalan. Banyak yang berkemah di atas supaya dapat matahari terbit dengan Rinjani di depan mata."
+    ],
+    "kegiatan": ["Bukit Selong", "Berkemah di Bukit Pergasingan", "Petik stroberi sesuai musim"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola", "daki"],
+    "waktu": "Matahari terbit, Mei sampai Oktober", "lama": "Sehari atau menginap",
+    "catatan": [{ "jenis": "awas", "rambu": "tanjakan", "teks": "Jalan ke sini menanjak dan berkelok. Yang gampang mabuk darat minum obat dulu. Malam dingin, bawa jaket." }],
+    "foto": [
+      { "file": "sembalun-1", "alt": "Lembah Sembalun berkabut saat matahari terbit", "fokus": null },
+      { "file": "sembalun-2", "alt": "Peternak sapi di Sembalun dengan Gunung Rinjani di belakang", "fokus": null },
+      { "file": "sembalun-3", "alt": "Puncak Rinjani dilihat dari perbukitan Sembalun", "fokus": null }
+    ]
+  },
+  {
+    "id": 12, "slug": "sendang-gile-tiu-kelep", "nama": "Sendang Gile dan Tiu Kelep", "pendek": "Tiu Kelep",
+    "wilayah": "Utara", "jenis": "Air terjun", "titik": "senaru", "laut": null, "kapal": 0,
+    "lokasi": "Senaru, Lombok Utara",
+    "ringkas": "Dua air terjun dalam satu jalur, yang kedua harus menyeberang sungai.",
+    "cerita": [
+      "Sendang Gile dekat, tinggal turun tangga sekitar 15 menit. Tiu Kelep lebih jauh, 30 sampai 45 menit lagi lewat hutan, saluran irigasi, dan beberapa kali menyeberang sungai.",
+      "Di Tiu Kelep airnya jatuh lebar dan anginnya membuat semua orang basah, walau tidak berenang."
+    ],
+    "kegiatan": ["Jalan kaki lewat hutan", "Mandi di kolam Tiu Kelep", "Mampir kampung adat Senaru"],
+    "fasilitas": ["parkir", "toilet", "makan", "daki"],
+    "waktu": "Jam 9 sampai 14", "lama": "3 jam",
+    "catatan": [
+      { "jenis": "awas", "rambu": "licin", "teks": "Batunya licin. Pakai sandal gunung, bukan sandal jepit." },
+      { "jenis": "wajib", "rambu": "pemandu", "teks": "Ke Tiu Kelep ditemani pemandu setempat dari Senaru." }
+    ],
+    "foto": [
+      { "file": "senaru-1", "alt": "Air terjun Tiu Kelep di tengah hutan Senaru", "fokus": null },
+      { "file": "senaru-2", "alt": "Air terjun Senaru di antara pepohonan", "fokus": null },
+      { "file": "senaru-3", "alt": "Air terjun Sendang Gile", "fokus": "60% 50%" }
+    ]
+  },
+  {
+    "id": 2, "slug": "senggigi", "nama": "Senggigi dan Bukit Malimbu", "pendek": "Senggigi",
+    "wilayah": "Barat", "jenis": "Pantai", "titik": "senggigi", "laut": null, "kapal": 0,
+    "lokasi": "Batulayar, Lombok Barat",
+    "ringkas": "Jalan pantai berkelok dengan sunset ke arah Gunung Agung.",
+    "cerita": [
+      "Yang dicari di sini justru jalannya. Dari Senggigi ke utara aspalnya menempel di tebing, tiap tikungan ada teluk baru.",
+      "Berhenti di Malimbu sekitar jam setengah enam. Tiga Gili kelihatan di kanan, Gunung Agung di Bali di kiri kalau langit bersih."
+    ],
+    "kegiatan": ["Sunset di Malimbu", "Pura Batu Bolong", "Jagung bakar di pinggir jalan"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola"],
+    "waktu": "Jam 16 sampai magrib", "lama": "2 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "tikungan", "teks": "Banyak tikungan tajam di jalur Senggigi ke Pemenang. Berhenti hanya di tempat yang disediakan." }],
+    "foto": [
+      { "file": "senggigi-2", "alt": "Matahari terbenam dari puncak Malimbu", "fokus": null },
+      { "file": "senggigi-1", "alt": "Jalan berkelok menuju Malimbu", "fokus": null },
+      { "file": "senggigi-3", "alt": "Gunung Agung di Bali terlihat dari pantai barat Lombok saat senja", "fokus": null },
+      { "file": "senggigi-4", "alt": "Perahu cadik di Pantai Senggigi saat senja", "fokus": null }
+    ]
+  },
+  {
+    "id": 13, "slug": "mataram-narmada-lingsar", "nama": "Mataram, Narmada, dan Lingsar", "pendek": "Mataram",
+    "wilayah": "Barat", "jenis": "Budaya", "titik": "mataram", "laut": null, "kapal": 0,
+    "lokasi": "Kota Mataram dan Lombok Barat",
+    "ringkas": "Masjid berkubah motif Sasak, taman raja, dan pura yang dipakai dua keyakinan.",
+    "cerita": [
+      "Kubah Islamic Center memakai motif tenun Sasak, bukan motif masjid pada umumnya. Menaranya bisa dinaiki untuk melihat kota.",
+      "Taman Narmada dibangun raja sebagai tiruan Rinjani dan Segara Anak. Sepuluh menit dari situ ada Pura Lingsar, tempat umat Hindu dan warga Sasak sama-sama berdoa. Tiap tahun mereka saling lempar ketupat dalam Perang Topat."
+    ],
+    "kegiatan": ["Naik menara Islamic Center", "Jalan di Taman Narmada", "Pura Lingsar", "Belanja mutiara di Sekarbela"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola"],
+    "waktu": "Pagi atau sore, cocok untuk hari terakhir", "lama": "Setengah hari",
+    "catatan": [{ "jenis": "wajib", "rambu": "pakaian", "teks": "Pakai baju menutup lutut dan bahu. Di pura biasanya dipinjami selendang." }],
+    "foto": [
+      { "file": "mataram-1", "alt": "Kubah Islamic Center Mataram dengan motif tenun Sasak", "fokus": null },
+      { "file": "mataram-2", "alt": "Gerbang Taman Narmada", "fokus": null },
+      { "file": "mataram-3", "alt": "Pintu ukir berwarna di Taman Narmada", "fokus": null }
+    ]
+  },
+  {
+    "id": 14, "slug": "pantai-pink", "nama": "Pantai Pink", "pendek": "Pantai Pink",
+    "wilayah": "Timur", "jenis": "Pantai", "titik": "pink", "laut": null, "kapal": 0,
+    "lokasi": "Jerowaru, Lombok Timur",
+    "ringkas": "Pasir merah muda di ujung tenggara, nama aslinya Pantai Tangsi.",
+    "cerita": [
+      "Warna pinknya dari serpihan karang merah yang bercampur pasir. Paling kelihatan waktu pasirnya basah dan matahari sudah tinggi.",
+      "Letaknya di ujung, jadi kebanyakan orang menggabungkannya dengan naik perahu ke pulau kecil di sekitarnya."
+    ],
+    "kegiatan": ["Snorkeling dekat pantai", "Naik perahu ke Gili Petelu", "Lihat tebing Tanjung Ringgit"],
+    "fasilitas": ["parkir", "toilet", "makan", "snorkel"],
+    "waktu": "Jam 10 sampai 14", "lama": "Seharian dengan perjalanan",
+    "catatan": [{ "jenis": "awas", "rambu": "rusak", "teks": "Beberapa kilometer terakhir jalannya rusak. Kalau habis hujan lebih enak lewat laut." }],
+    "foto": [
+      { "file": "pink-1", "alt": "Pasir merah muda Pantai Pink dengan perahu biru", "fokus": null },
+      { "file": "pink-2", "alt": "Pasir Pantai Pink dan air laut bergradasi hijau biru", "fokus": "50% 70%" }
+    ]
+  },
+  {
+    "id": 15, "slug": "desa-sade", "nama": "Desa Sade", "pendek": "Desa Sade",
+    "wilayah": "Tengah", "jenis": "Budaya", "titik": "sade", "laut": null, "kapal": 0,
+    "lokasi": "Rembitan, Lombok Tengah",
+    "ringkas": "Kampung Sasak yang lantai rumahnya digosok kotoran kerbau.",
+    "cerita": [
+      "Sekitar 150 rumah berdinding bambu dan beratap alang-alang, masih ditinggali. Lantainya tanah liat yang rutin dilapisi kotoran kerbau. Katanya supaya keras dan tidak berdebu, dan memang tidak bau.",
+      "Warga yang jadi pemandu akan menjelaskan lumbung, aturan rumah, dan cerita kawin lari. Kalau ada pertunjukan, biasanya gendang beleq atau peresean, adu rotan pakai tameng kulit kerbau."
+    ],
+    "kegiatan": ["Keliling kampung dengan pemandu warga", "Lihat orang menenun", "Nonton peresean kalau ada"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola"],
+    "waktu": "Jam 8 sampai 16", "lama": "1 jam",
+    "catatan": [{ "jenis": "wajib", "rambu": "kamera", "teks": "Minta izin dulu sebelum memotret orang atau masuk rumah." }],
+    "foto": [
+      { "file": "sade-3", "alt": "Perempuan Sasak menampi beras di depan rumah", "fokus": "28% 50%" },
+      { "file": "sade-1", "alt": "Lumbung padi Sasak beratap alang-alang", "fokus": null },
+      { "file": "budaya-2", "alt": "Dua petarung peresean dengan tameng dan rotan", "fokus": null },
+      { "file": "sade-2", "alt": "Rumah bambu beratap alang-alang", "fokus": null }
+    ]
+  },
+  {
+    "id": 16, "slug": "desa-sukarara", "nama": "Desa Sukarara", "pendek": "Sukarara",
+    "wilayah": "Tengah", "jenis": "Budaya", "titik": "sukarara", "laut": null, "kapal": 0,
+    "lokasi": "Jonggat, Lombok Tengah",
+    "ringkas": "Desa penenun songket. Boleh duduk dan mencoba alatnya.",
+    "cerita": [
+      "Di Sukarara hampir tiap rumah punya alat tenun. Anak perempuan belajar sejak kecil, dan dulu belum boleh menikah kalau belum bisa menenun.",
+      "Satu songket bisa makan waktu berminggu-minggu sampai berbulan-bulan tergantung motifnya. Setelah lihat prosesnya, harganya jadi masuk akal."
+    ],
+    "kegiatan": ["Coba menenun", "Foto pakai baju adat", "Beli langsung dari penenun"],
+    "fasilitas": ["parkir", "toilet"],
+    "waktu": "Jam 9 sampai 16", "lama": "1 jam",
+    "catatan": [{ "jenis": "wajib", "rambu": "uang", "teks": "Menawar boleh, tapi yang sopan. Ini kerja berbulan-bulan." }],
+    "foto": [
+      { "file": "sukarara-1", "alt": "Perempuan Sasak menenun dengan alat tenun tradisional", "fokus": "50% 40%" },
+      { "file": "sukarara-2", "alt": "Deretan kain tenun Lombok", "fokus": null },
+      { "file": "sukarara-3", "alt": "Penenun memperlihatkan kain songket", "fokus": null }
+    ]
+  },
+  {
+    "id": 17, "slug": "benang-kelambu", "nama": "Benang Stokel dan Benang Kelambu", "pendek": "Benang Kelambu",
+    "wilayah": "Tengah", "jenis": "Air terjun", "titik": "benang", "laut": null, "kapal": 0,
+    "lokasi": "Batukliang Utara, Lombok Tengah",
+    "ringkas": "Air keluar dari sela tanaman dan jatuh seperti kelambu.",
+    "cerita": [
+      "Benang Kelambu tidak punya sungai di atasnya. Airnya mata air yang merembes dari tebing penuh tanaman, lalu turun tipis-tipis seperti kain kelambu.",
+      "Benang Stokel dulu yang dilewati, dekat dari gerbang. Ke Kelambu jalan kaki lagi sekitar setengah jam, atau naik ojek kalau malas."
+    ],
+    "kegiatan": ["Jalan kaki ke dua air terjun", "Berendam di kolam", "Makan siang di Aik Berik"],
+    "fasilitas": ["parkir", "toilet", "makan", "mushola"],
+    "waktu": "Jam 8 sampai 14", "lama": "2 sampai 3 jam",
+    "catatan": [{ "jenis": "awas", "rambu": "licin", "teks": "Tangganya banyak dan lembap. Pelan-pelan waktu turun." }],
+    "foto": [
+      { "file": "benang-1", "alt": "Air terjun Benang Kelambu di tebing penuh tanaman", "fokus": "50% 40%" },
+      { "file": "benang-2", "alt": "Sungai dan pakis pohon di jalur Benang Stokel", "fokus": null }
+    ]
+  }
+]

@@ -1,0 +1,38 @@
+name: Terbitkan ke GitHub Pages
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  terbit:
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploy.outputs.page_url }}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 17
+          cache: maven
+      - name: Tes dan bungkus
+        run: bash ./mvnw -B -q package
+      - name: Simpan jadi HTML
+        run: java -jar target/tour-de-lombok-0.0.1-SNAPSHOT.jar --spring.profiles.active=ekspor
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: target/situs
+      - id: deploy
+        uses: actions/deploy-pages@v4

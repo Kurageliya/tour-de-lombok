@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${p.nama + ', ' + tour.nama}, ${p.ringkas})}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main>
+    <section class="rute-halaman">
+        <div class="rute-peta">
+            <div class="peta" data-peta="paket" th:attr="data-titik-rute=${#strings.listJoin(p.titikRute, ',')}">
+                <div class="peta-dalam">
+                    <img class="peta-dasar" th:src="@{/peta/lombok.webp}" width="1600" height="1393" alt="Peta relief Pulau Lombok">
+                    <svg class="peta-rute" viewBox="0 0 1600 1393" aria-hidden="true"></svg>
+                </div>
+            </div>
+        </div>
+        <div class="rute-isi">
+            <div class="detail-papan">
+                <h1 th:text="${p.nama}">Nama paket</h1>
+                <p><span th:text="${p.lama}">1 hari</span>, <span th:text="${jarak.totalKm(p.titikRute)}">0</span> km di jalan</p>
+            </div>
+            <p class="pembuka" th:text="${p.ringkas}">Ringkas</p>
+            <p class="cocok"><b>Cocok untuk:</b> <span th:text="${p.cocok}">siapa</span></p>
+
+            <section class="hari" th:each="h : ${p.hari}">
+                <h2 th:if="${p.hari.size() > 1}" th:text="${h.judul}">Hari pertama</h2>
+                <ol class="jam">
+                    <li th:each="s : ${h.singgah}" th:attr="data-singgah=${s.titik}" th:class="${s.wisata != null ? 'tempat' : null}">
+                        <time th:text="${s.jam}">08.00</time>
+                        <div class="singgah">
+                            <div>
+                                <a th:if="${s.wisata != null}" th:href="@{/wisata/{w}(w=${s.wisata})}" th:text="${s.nama}">Tempat</a>
+                                <b th:if="${s.wisata == null}" th:text="${s.nama}">Jemput</b>
+                                <p th:text="${s.teks}">Teks</p>
+                            </div>
+                            <a class="singgah-foto" th:if="${s.wisata != null and fotoTempat.get(s.wisata) != null}" th:with="f=${fotoTempat.get(s.wisata)}"
+                               th:href="@{/wisata/{w}(w=${s.wisata})}" tabindex="-1" aria-hidden="true">
+                                <img th:src="@{'/foto/' + ${f.file} + '-800.webp'}" alt="" th:style="${f.gaya}" width="160" height="120" loading="lazy" decoding="async">
+                            </a>
+                        </div>
+                    </li>
+                </ol>
+            </section>
+
+            <section class="harga-kartu">
+                <h2 class="harga-judul">Harga dan isinya</h2>
+                <div class="isi-harga">
+                    <div><h3>Sudah termasuk</h3><ul class="ceklis"><li th:each="t : ${p.termasuk}" th:text="${t}">Mobil</li></ul></div>
+                    <div><h3>Belum termasuk</h3><ul class="ceklis belum"><li th:each="t : ${p.belum}" th:text="${t}">Makan</li></ul></div>
+                </div>
+                <div class="harga-baris">
+                    <p th:if="${p.harga != null}"><b th:text="${p.harga}">Rp</b></p>
+                    <p th:if="${p.harga == null}">Harganya tergantung jumlah orang dan titik jemput.</p>
+                    <a class="tombol hijau" th:href="${wa.paket(p.nama)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Tanya paket ini</a>
+                </div>
+            </section>
+        </div>
+    </section>
+
+    <section class="wadah bagian">
+        <h2 class="detail-bagian-judul">Paket lain</h2>
+        <div class="paket-kotak">
+            <th:block th:each="l : ${lain}"><article th:replace="~{bagian :: kartu-paket(${l})}"></article></th:block>
+        </div>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.paket(p.nama)})}"></div>
+<script type="application/json" id="matriks" th:utext="${jarak.matriksJson()}"></script>
+<script type="module" th:src="@{/js/peta.js(v=1)}"></script>
+</body>
+</html>

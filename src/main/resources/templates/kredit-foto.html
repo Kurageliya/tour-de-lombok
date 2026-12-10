@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${'Kredit foto, ' + tour.nama}, 'Daftar pemilik foto dan sumber peta di website ini.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main class="wadah bagian halaman">
+    <div class="judul-baris">
+        <h1>Kredit foto dan peta</h1>
+        <p>Foto dipotong dan diperkecil dari aslinya. Hak cipta tetap milik pemotretnya. Klik judulnya untuk melihat foto asli dan lisensinya.</p>
+    </div>
+    <ul class="kredit">
+        <li th:each="k : ${kredit}">
+            <img th:src="@{'/foto/' + ${k.key} + '-800.webp'}" alt="" width="400" height="300" loading="lazy" decoding="async">
+            <a th:if="${!#strings.isEmpty(k.value.hal)}" th:href="${k.value.hal}" target="_blank" rel="noopener" th:text="${k.value.judul}">Judul</a>
+            <b th:if="${#strings.isEmpty(k.value.hal)}" th:text="${k.value.judul}">Judul</b>
+            <small th:text="${k.value.oleh}">oleh</small>
+            <span class="kredit-lisensi" th:text="${k.value.lisensi}">CC BY 4.0</span>
+        </li>
+    </ul>
+    <section class="kredit-lain">
+        <h2 class="harga-judul">Peta, piktogram, dan huruf</h2>
+        <dl>
+            <div><dt>Garis pantai, jalan, rute</dt><dd>&copy; kontributor OpenStreetMap (ODbL)</dd></div>
+            <div><dt>Relief peta</dt><dd>Terrain Tiles dari AWS Open Data</dd></div>
+            <div><dt>Piktogram</dt><dd>Maki dan Temaki (CC0)</dd></div>
+            <div><dt>Huruf</dt><dd>Overpass dan Young Serif (OFL)</dd></div>
+        </dl>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+</body>
+</html>

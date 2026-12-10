@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+
+<head th:fragment="kepala(judul, ringkas)">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title th:text="${judul}">Tour de Lombok</title>
+    <meta name="description" th:content="${ringkas}">
+    <meta name="theme-color" content="#00693c">
+    <meta property="og:title" th:content="${judul}">
+    <meta property="og:description" th:content="${ringkas}">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="id_ID">
+    <meta th:if="${!#strings.isEmpty(tour.alamat)}" property="og:image" th:content="${tour.alamat + '/og.jpg'}">
+    <link rel="icon" th:href="@{/favicon.svg}" type="image/svg+xml">
+    <link rel="preload" th:href="@{/font/overpass.woff2}" as="font" type="font/woff2" crossorigin>
+    <link rel="preload" th:href="@{/font/youngserif.woff2}" as="font" type="font/woff2" crossorigin>
+    <link rel="stylesheet" th:href="@{/css/gaya.css(v=20)}">
+    <!-- Kelas "js": bagian yang butuh JavaScript (tombol jenis, gerak pembuka papan) hanya tampil kalau JS jalan. -->
+    <script>document.documentElement.classList.add('js')</script>
+    <script th:src="@{/js/situs.js(v=5)}" defer></script>
+</head>
+
+<body>
+
+<!-- Baris atas -->
+<header th:fragment="atas" class="atas" th:classappend="${halaman == '/' ? 'atas-foto' : null}">
+    <div class="wadah atas-isi">
+        <a class="merek" th:href="@{/}" th:aria-label="${tour.nama} + ', ke beranda'">
+            <span th:text="${tour.nama}">Tour de Lombok</span>
+        </a>
+        <nav class="menu" aria-label="Menu utama">
+            <a th:href="@{/wisata}" th:attr="aria-current=${#strings.startsWith(halaman, '/wisata') ? 'page' : null}">Wisata</a>
+            <a th:href="@{/paket}" th:attr="aria-current=${#strings.startsWith(halaman, '/paket') ? 'page' : null}">Paket</a>
+            <a th:href="@{/oleh-oleh}" th:attr="aria-current=${halaman == '/oleh-oleh' ? 'page' : null}"><span class="panjang">Makan dan oleh-oleh</span><span class="pendek">Oleh-oleh</span></a>
+            <a th:href="@{/kontak}" th:attr="aria-current=${halaman == '/kontak' ? 'page' : null}">Kontak</a>
+        </nav>
+        <a class="ke-rencana" th:href="@{/} + '#rencana'">Rencanaku <b data-jumlah-rencana>0</b></a>
+        <a class="tombol hijau atas-wa" th:href="${wa.umum()}" target="_blank" rel="noopener">
+            <svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>WhatsApp
+        </a>
+    </div>
+</header>
+
+<!-- Baris bawah khusus HP -->
+<div th:fragment="bawah(pesan)" class="bawah-hp">
+    <a th:href="@{/} + '#rencana'">Rencanaku <b data-jumlah-rencana>0</b></a>
+    <a class="hijau" th:href="${pesan}" target="_blank" rel="noopener">
+        <svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Tanya di WhatsApp
+    </a>
+</div>
+
+<!-- Satu tempat wisata di daftar. ukuran = kelas CSS -->
+<a th:fragment="petak(w, ukuran)" class="petak" th:classappend="${ukuran}" th:href="@{/wisata/{s}(s=${w.slug})}"
+   th:attr="data-slug=${w.slug},data-jenis=${w.jenis}">
+    <span class="petak-foto">
+        <img th:src="@{'/foto/' + ${w.sampul.file} + '-800.webp'}"
+             th:srcset="@{'/foto/' + ${w.sampul.file} + '-800.webp'} + ' 800w, ' + @{'/foto/' + ${w.sampul.file} + '-1600.webp'} + ' 1600w'"
+             sizes="(max-width: 700px) 92vw, 55vw" th:alt="${w.sampul.alt}" th:style="${w.sampul.gaya}" loading="lazy" decoding="async">
+        <span class="plat" th:attr="data-titik=${w.titik}">
+            <svg class="plat-panah" aria-hidden="true"><use th:href="@{/rambu.svg#panah}"/></svg>
+            <span><b data-km th:text="${jarak.km('bandara', w.titik)}">0</b> km<th:block th:if="${w.kapal > 0}"> + kapal</th:block></span>
+        </span>
+    </span>
+    <span class="petak-nama" th:text="${w.nama}">Nama</span>
+    <span class="petak-ringkas" th:text="${w.ringkas}">Ringkas</span>
+</a>
+
+<!-- Tombol jenis wisata (beranda dan halaman wisata). label = tombol pertama; jumlah = angkanya, null kalau tanpa angka -->
+<div th:fragment="pilih-jenis(label, jumlah)" class="pilih-jenis" role="group" aria-label="Pilih jenis wisata">
+    <button type="button" data-jenis-pilih="" aria-pressed="true"><span th:text="${label}">Semua</span> <small th:if="${jumlah != null}" th:text="${jumlah}">0</small></button>
+    <button type="button" th:each="j : ${jenis}" th:attr="data-jenis-pilih=${j.nama}" aria-pressed="false">
+        <svg aria-hidden="true"><use th:href="@{'/rambu.svg#' + ${j.ikon}}"/></svg><span th:text="${j.nama}">Pantai</span> <small th:text="${j.jumlah}">0</small>
+    </button>
+</div>
+
+<!-- Kartu wisata: foto dengan plat km, nama, ringkas, lama, kapal, tombol rencana.
+     tampil = false: disembunyikan dulu (di beranda, yang bukan pilihan; muncul lewat tombol jenis). -->
+<article th:fragment="kartu(w, tampil)" class="petak kartu" th:classappend="${tampil ? 'unggulan' : null}" th:hidden="${!tampil}"
+         th:attr="data-slug=${w.slug},data-jenis=${w.jenis}">
+    <a class="petak-foto" th:href="@{/wisata/{s}(s=${w.slug})}" tabindex="-1" aria-hidden="true">
+        <img th:src="@{'/foto/' + ${w.sampul.file} + '-800.webp'}"
+             th:srcset="@{'/foto/' + ${w.sampul.file} + '-800.webp'} + ' 800w, ' + @{'/foto/' + ${w.sampul.file} + '-1600.webp'} + ' 1600w'"
+             sizes="(max-width: 900px) min(80vw, 340px), 31vw" th:alt="${w.sampul.alt}" th:style="${w.sampul.gaya}" loading="lazy" decoding="async">
+        <span class="plat" th:attr="data-titik=${w.titik}">
+            <svg class="plat-panah" aria-hidden="true"><use th:href="@{/rambu.svg#panah}"/></svg>
+            <span><b data-km th:text="${jarak.km('bandara', w.titik)}">0</b> km<th:block th:if="${w.kapal > 0}"> + kapal</th:block></span>
+        </span>
+    </a>
+    <h3 class="kartu-nama"><a th:href="@{/wisata/{s}(s=${w.slug})}" th:text="${w.nama}">Nama</a></h3>
+    <p class="kartu-ringkas" th:text="${w.ringkas}">Ringkas</p>
+    <div class="kartu-bawah">
+        <p class="kartu-info">
+            <span th:title="${'Waktu terbaik: ' + w.waktu}"><svg aria-hidden="true"><use th:href="@{/rambu.svg#jam}"/></svg><th:block th:text="${w.lama}">2 jam</th:block></span>
+            <span th:if="${w.kapal > 0}"><svg aria-hidden="true"><use th:href="@{/rambu.svg#kapal}"/></svg><th:block th:text="${'Kapal ' + w.kapal + ' menit'}">Kapal</th:block></span>
+        </p>
+        <button type="button" class="kartu-tambah" th:attr="data-tambah=${w.slug},data-nama=${w.pendek}">+ Rencanaku</button>
+    </div>
+</article>
+
+<!-- Satu baris paket -->
+<a th:fragment="baris-paket(p)" class="jadwal" th:href="@{/paket/{s}(s=${p.slug})}">
+    <img th:src="@{'/foto/' + ${p.foto.file} + '-800.webp'}" th:alt="${p.foto.alt}" th:style="${p.foto.gaya}" loading="lazy" decoding="async">
+    <span class="jadwal-nama"><b th:text="${p.nama}">Nama</b><span th:text="${p.lama}">1 hari</span></span>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use th:href="@{/rambu.svg#mobil}"/></svg>
+        <span class="strip-henti" th:each="t : ${p.tempat}"><i></i><span th:text="${t}">Tempat</span></span>
+    </span>
+    <span class="jadwal-harga" th:text="${p.harga ?: 'Tanya harga'}">Tanya harga</span>
+</a>
+
+<!-- Kartu paket di halaman Paket: foto dengan plat lama perjalanan, isi singkat, strip rute, yang sudah termasuk. -->
+<article th:fragment="kartu-paket(p)" class="paket-kartu">
+    <a class="paket-foto" th:href="@{/paket/{s}(s=${p.slug})}" tabindex="-1" aria-hidden="true">
+        <img th:src="@{'/foto/' + ${p.foto.file} + '-800.webp'}"
+             th:srcset="@{'/foto/' + ${p.foto.file} + '-800.webp'} + ' 800w, ' + @{'/foto/' + ${p.foto.file} + '-1600.webp'} + ' 1600w'"
+             sizes="(max-width: 900px) 92vw, 46vw" th:alt="${p.foto.alt}" th:style="${p.foto.gaya}" loading="lazy" decoding="async">
+        <span class="plat"><svg aria-hidden="true"><use th:href="@{/rambu.svg#jam}"/></svg><b th:text="${p.lama}">1 hari</b></span>
+    </a>
+    <h2 class="paket-nama"><a th:href="@{/paket/{s}(s=${p.slug})}" th:text="${p.nama}">Nama</a></h2>
+    <p class="paket-ringkas" th:text="${p.ringkas}">Ringkas</p>
+    <p class="paket-cocok" th:if="${p.cocok != null}"><b>Cocok untuk</b> <th:block th:text="${#strings.toLowerCase(p.cocok.substring(0, 1)) + p.cocok.substring(1)}">siapa</th:block></p>
+    <span class="strip" aria-hidden="true">
+        <svg class="strip-mobil"><use th:href="@{/rambu.svg#mobil}"/></svg>
+        <span class="strip-henti" th:each="t : ${p.tempat}"><i></i><span th:text="${t}">Tempat</span></span>
+    </span>
+    <p class="paket-termasuk" th:if="${!#lists.isEmpty(p.termasuk)}"><b>Sudah termasuk</b> <th:block th:text="${#strings.listJoin(p.termasuk, ', ')}">mobil</th:block></p>
+    <div class="paket-bawah">
+        <a class="paket-harga" th:href="${wa.paket(p.nama)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg><th:block th:text="${p.harga ?: 'Tanya harga'}">Tanya harga</th:block></a>
+        <a class="tombol hijau" th:href="@{/paket/{s}(s=${p.slug})}">Lihat jadwalnya</a>
+    </div>
+</article>
+
+<!-- Rambu tunggal: kuning belah ketupat, merah bulat, biru bulat -->
+<span th:fragment="rambu(jenis, id)" class="rambu" th:classappend="${jenis}" aria-hidden="true">
+    <svg viewBox="0 0 100 100">
+        <rect th:if="${jenis == 'awas'}" x="15" y="15" width="70" height="70" rx="7" transform="rotate(45 50 50)" class="r-isi"/>
+        <rect th:if="${jenis == 'awas'}" x="20" y="20" width="60" height="60" rx="4" transform="rotate(45 50 50)" class="r-garis"/>
+        <circle th:if="${jenis == 'jangan'}" cx="50" cy="50" r="46" class="r-isi"/>
+        <circle th:if="${jenis == 'wajib'}" cx="50" cy="50" r="47" class="r-isi"/>
+        <svg th:attr="x=${jenis == 'wajib' ? '25' : '28'},y=${jenis == 'wajib' ? '25' : '28'},width=${jenis == 'wajib' ? '50' : '44'},height=${jenis == 'wajib' ? '50' : '44'}" class="r-gambar"><use th:href="@{/rambu.svg} + '#' + ${id}"/></svg>
+        <path th:if="${jenis == 'jangan'}" d="M19 19 81 81" class="r-coret"/>
+    </svg>
+</span>
+
+<!-- Kaki halaman -->
+<footer th:fragment="kaki" class="kaki">
+    <div class="marka" aria-hidden="true"></div>
+    <div class="wadah kaki-isi">
+        <div class="kaki-papan">
+            <p class="papan-judul">Kirim tanggal dan jumlah orang, kami balas dengan rute dan harganya.</p>
+            <a class="papan-arah" th:href="${wa.umum()}" target="_blank" rel="noopener">
+                <svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>
+                <span>WhatsApp<small th:if="${tour.adaWa()}" th:text="${tour.waTampil()}">0812</small></span>
+                <svg class="kanan" aria-hidden="true"><use th:href="@{/rambu.svg#panah}"/></svg>
+            </a>
+        </div>
+        <div class="kaki-kolom">
+            <a th:href="@{/wisata}">Wisata</a>
+            <a th:href="@{/paket}">Paket</a>
+            <a th:href="@{/} + '#rencana'">Susun rencana</a>
+            <a th:href="@{/oleh-oleh}">Makan dan oleh-oleh</a>
+            <a th:href="@{/kontak}">Kontak</a>
+        </div>
+        <div class="kaki-kolom">
+            <a th:if="${!#strings.isEmpty(tour.email)}" th:href="'mailto:' + ${tour.email}" th:text="${tour.email}">email</a>
+            <a th:if="${!#strings.isEmpty(tour.instagram)}" th:href="'https://instagram.com/' + ${tour.instagram}" target="_blank" rel="noopener" th:text="'@' + ${tour.instagram}">ig</a>
+            <span th:if="${!#strings.isEmpty(tour.jamBalas)}" th:text="'Balas chat ' + ${tour.jamBalas}">jam</span>
+            <a th:href="@{/kredit-foto}">Kredit foto dan peta</a>
+            <span>&copy; <span th:text="${tahun}">2026</span> <span th:text="${tour.nama}">Tour de Lombok</span></span>
+        </div>
+    </div>
+</footer>
+
+</body>
+</html>

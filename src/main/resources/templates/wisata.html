@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${'Wisata di Lombok, ' + tour.nama}, 'Pantai, gili, gunung, air terjun, dan kampung Sasak di Lombok, lengkap dengan jarak lewat jalan dari titik berangkatmu.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main class="wadah bagian halaman">
+    <div class="judul-baris">
+        <h1>Wisata di Lombok</h1>
+        <p>Dikelompokkan menurut arah, karena tempat yang searah enak digabung dalam satu hari.</p>
+    </div>
+    <div class="saring">
+        <div th:replace="~{bagian :: pilih-jenis('Semua', ${jumlah})}"></div>
+        <label class="asal">Jarak dari
+            <select data-asal>
+                <option value="bandara">Bandara Lombok</option>
+                <option value="mataram">Mataram</option>
+                <option value="senggigi">Senggigi</option>
+                <option value="kuta">Kuta Mandalika</option>
+                <option value="bangsal">Pelabuhan Bangsal</option>
+                <option value="lembar">Pelabuhan Lembar</option>
+            </select>
+        </label>
+    </div>
+
+    <section class="wilayah" th:each="e : ${wilayah}" th:attr="data-wilayah=${e.key}">
+        <h2 class="wilayah-papan"><svg aria-hidden="true" th:classappend="${'arah-' + #strings.toLowerCase(e.key)}"><use th:href="@{/rambu.svg#panah}"/></svg><span th:text="${e.key == 'Gili' ? 'Gili, naik kapal' : 'Lombok ' + #strings.toLowerCase(e.key)}">Lombok selatan</span></h2>
+        <div class="kartu-kotak">
+            <th:block th:each="w : ${e.value}"><article th:replace="~{bagian :: kartu(${w}, true)}"></article></th:block>
+        </div>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.umum()})}"></div>
+<script type="application/json" id="matriks" th:utext="${jarak.matriksJson()}"></script>
+</body>
+</html>

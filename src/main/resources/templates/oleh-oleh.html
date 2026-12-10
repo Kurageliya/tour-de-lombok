@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${'Makan dan oleh-oleh Lombok, ' + tour.nama}, 'Makanan Lombok yang wajib dicoba dan tempat beli oleh-oleh.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main class="bagian halaman">
+    <div class="wadah">
+        <div class="judul-baris">
+            <h1>Makan dan oleh-oleh</h1>
+            <p>Bisa diselipkan di hari mana pun. Bilang saja waktu kirim rencana.</p>
+        </div>
+    </div>
+
+    <!-- Makan: satu kartu per makanan, dengan fotonya sendiri. -->
+    <section class="wadah">
+        <h2 class="wilayah-papan"><svg aria-hidden="true"><use th:href="@{/rambu.svg#makan}"/></svg><span>Makan</span></h2>
+        <div class="kartu-kotak makan-kotak">
+            <article class="makan-kartu" th:each="o : ${makan}">
+                <span class="petak-foto">
+                    <img th:if="${o.foto != null}" th:src="@{'/foto/' + ${o.foto.file} + '-800.webp'}" th:alt="${o.foto.alt}" th:style="${o.foto.gaya}" loading="lazy" decoding="async">
+                </span>
+                <h3 th:text="${o.nama}">Nama</h3>
+                <p class="makan-lokasi"><svg aria-hidden="true"><use th:href="@{/rambu.svg#lokasi}"/></svg><span th:text="${o.lokasi}">Lokasi</span></p>
+                <p class="makan-isi" th:text="${o.isi}">Isi</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Beli: daftar tempat belanja di samping foto tenun (tempat-tempat ini tidak punya foto berlisensi bebas). -->
+    <section class="wadah belah balik beli">
+        <div class="belah-foto satu">
+            <img th:src="@{/foto/sukarara-2-1600.webp}" alt="Deretan kain tenun Lombok" loading="lazy">
+        </div>
+        <div>
+            <h2 class="wilayah-papan"><svg aria-hidden="true"><use th:href="@{/rambu.svg#uang}"/></svg><span>Beli oleh-oleh</span></h2>
+            <dl class="menu-daftar">
+                <div th:each="o : ${beli}"><dt><span th:text="${o.nama}">Nama</span> <small><svg aria-hidden="true"><use th:href="@{/rambu.svg#lokasi}"/></svg><th:block th:text="${o.lokasi}">Lokasi</th:block></small></dt><dd th:text="${o.isi}">Isi</dd></div>
+            </dl>
+        </div>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.umum()})}"></div>
+</body>
+</html>

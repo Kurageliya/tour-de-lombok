@@ -1,0 +1,10 @@
+[
+  { "id": 201, "jenis": "makan", "nama": "Ayam taliwang", "lokasi": "Cakranegara, Mataram", "isi": "Ayam kampung muda dibakar dengan bumbu cabai dan terasi. Minta level pedasnya dari awal, bawaannya sudah pedas.", "foto": { "file": "makan-1", "alt": "Ayam bakar taliwang di atas daun pisang", "fokus": null } },
+  { "id": 202, "jenis": "makan", "nama": "Plecing kangkung", "lokasi": "Hampir semua warung Sasak", "isi": "Kangkung Lombok batangnya besar dan renyah, disiram sambal tomat terasi. Selalu datang bareng taliwang.", "foto": { "file": "makan-2", "alt": "Plecing kangkung dengan sambal dan kacang", "fokus": null } },
+  { "id": 203, "jenis": "makan", "nama": "Sate bulayak", "lokasi": "Taman Narmada dan Suranadi", "isi": "Sate dengan kuah santan, dimakan dengan lontong yang dililit daun aren seperti spiral.", "foto": { "file": "makan-3", "alt": "Sate bulayak dan lontong bulayak di atas daun pisang", "fokus": null } },
+  { "id": 204, "jenis": "makan", "nama": "Nasi balap Puyung", "lokasi": "Puyung, dekat bandara", "isi": "Nasi, ayam suwir pedas, kedelai goreng. Cocok dimakan sebelum naik pesawat.", "foto": { "file": "makan-4", "alt": "Sepiring nasi balap Puyung dengan ayam, kacang panjang, dan sambal", "fokus": null } },
+  { "id": 101, "jenis": "beli", "nama": "Sasaku Lombok Merchandise", "lokasi": "Mataram dan Senggigi", "isi": "Toko oleh-oleh modern: kaus, camilan, dan mutiara dalam satu tempat." },
+  { "id": 102, "jenis": "beli", "nama": "Pasar Cakranegara", "lokasi": "Cakranegara, Mataram", "isi": "Pasar lama untuk kain tenun, jajanan, dan terasi Lombok. Datang pagi." },
+  { "id": 103, "jenis": "beli", "nama": "Mutiara Sekarbela", "lokasi": "Sekarbela, Mataram", "isi": "Deretan toko mutiara air laut dan air tawar. Yang air laut lebih mahal dan bersertifikat." },
+  { "id": 104, "jenis": "beli", "nama": "Songket Sukarara", "lokasi": "Sukarara, Lombok Tengah", "isi": "Beli langsung dari penenunnya, sekalian lihat cara membuatnya." }
+]

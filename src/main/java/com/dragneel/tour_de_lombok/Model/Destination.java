@@ -1,21 +1,5 @@
 package com.dragneel.tour_de_lombok.Model;
 
-import jakarta.persistence.*;
-import lombok.AllArgsConstructor;
-import lombok.Data;
-import lombok.NoArgsConstructor;
-
-@Data
-@AllArgsConstructor
-@NoArgsConstructor
-@Entity
-public class Destination {
-
-    @Id
-    @GeneratedValue(strategy = GenerationType.IDENTITY)
-    private Long id;
-    private String name;
-    private String location;
-    private String description;
-
+/** Bentuk JSON REST API /destination/all, sama seperti versi pertama. */
+public record Destination(Long id, String name, String location, String description) {
 }

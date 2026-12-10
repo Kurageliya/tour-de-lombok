@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${w.nama + ', ' + tour.nama}, ${w.ringkas})}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main>
+    <section class="sampul">
+        <img th:src="@{'/foto/' + ${w.sampul.file} + '-1600.webp'}"
+             th:srcset="@{'/foto/' + ${w.sampul.file} + '-800.webp'} + ' 800w, ' + @{'/foto/' + ${w.sampul.file} + '-1600.webp'} + ' 1600w'"
+             sizes="100vw" th:alt="${w.sampul.alt}" th:style="${w.sampul.gaya}" fetchpriority="high">
+    </section>
+
+    <div class="wadah detail">
+        <div class="detail-papan">
+            <h1 th:text="${w.nama}">Nama</h1>
+            <p th:text="${w.lokasi}">Lokasi</p>
+            <div class="detail-jarak" th:attr="data-titik=${w.titik}">
+                <svg class="plat-panah" aria-hidden="true"><use th:href="@{/rambu.svg#panah}"/></svg>
+                <span><b data-km th:text="${jarak.km('bandara', w.titik)}">0</b> km, sekitar <span data-lama th:text="${jarak.lama(jarak.menit('bandara', w.titik))}">1 jam</span> dari <span data-nama-asal>Bandara Lombok</span><th:block th:if="${w.kapal > 0}" th:text="', lanjut kapal ' + ${w.kapal} + ' menit'"></th:block></span>
+            </div>
+        </div>
+
+        <div class="detail-isi">
+            <div class="detail-cerita">
+                <p class="pembuka" th:text="${w.ringkas}">Ringkas</p>
+                <p th:each="c : ${w.cerita}" th:text="${c}">Cerita</p>
+                <h2>Yang biasa dilakukan</h2>
+                <ul class="kegiatan"><li th:each="k : ${w.kegiatan}" th:text="${k}">Kegiatan</li></ul>
+                <ul class="catatan" th:if="${!w.catatan.isEmpty()}">
+                    <li th:each="c : ${w.catatan}"><span th:replace="~{bagian :: rambu(${c.jenis}, ${c.rambu})}"></span><p th:text="${c.teks}">Catatan</p></li>
+                </ul>
+            </div>
+
+            <aside class="detail-sisi">
+                <p class="sisi-judul">Sebelum ke sini</p>
+                <dl>
+                    <div><dt>Datang</dt><dd th:text="${w.waktu}">Pagi</dd></div>
+                    <div><dt>Lamanya</dt><dd th:text="${w.lama}">2 jam</dd></div>
+                </dl>
+                <ul class="fasilitas" aria-label="Fasilitas">
+                    <li th:each="f : ${w.fasilitas}" th:with="nama=${ {'parkir':'Parkir','toilet':'Toilet','makan':'Warung makan','mushola':'Mushola','kapal':'Naik kapal','sepeda':'Sewa sepeda','snorkel':'Berenang dan snorkeling','selancar':'Selancar','daki':'Jalan kaki'}.get(f) }"><svg aria-hidden="true"><use th:href="@{/rambu.svg} + '#' + ${f}"/></svg><span th:text="${nama}">Parkir</span></li>
+                </ul>
+                <a class="tombol hijau" th:href="${wa.wisata(w.nama)}" target="_blank" rel="noopener"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Tanya soal tempat ini</a>
+                <button type="button" class="tombol garis" data-tambah th:attr="data-tambah=${w.slug}">Masukkan ke rencanaku</button>
+            </aside>
+        </div>
+
+        <div class="galeri" th:if="${w.foto.size() > 1}" th:classappend="${'isi-' + (w.foto.size() - 1)}">
+            <figure th:each="f, i : ${w.foto}" th:if="${i.index > 0}">
+                <img th:src="@{'/foto/' + ${f.file} + '-800.webp'}" th:srcset="@{'/foto/' + ${f.file} + '-800.webp'} + ' 800w, ' + @{'/foto/' + ${f.file} + '-1600.webp'} + ' 1600w'"
+                     sizes="(max-width: 700px) 92vw, 50vw" th:alt="${f.alt}" th:style="${f.gaya}" loading="lazy" decoding="async">
+                <figcaption><span th:text="${f.alt}">Keterangan</span><small th:if="${kredit.get(f.file) != null}" th:text="'Foto: ' + ${kredit.get(f.file).oleh}">Foto</small></figcaption>
+            </figure>
+        </div>
+    </div>
+
+    <div class="pantai" aria-hidden="true"></div>
+    <section class="laut laut-kecil">
+        <div class="wadah laut-isi">
+            <div class="susun">
+                <h2>Jalannya begini</h2>
+                <label class="asal gelap">Berangkat dari
+                    <select data-asal>
+                        <option value="bandara">Bandara Lombok</option>
+                        <option value="mataram">Mataram</option>
+                        <option value="senggigi">Senggigi</option>
+                        <option value="kuta">Kuta Mandalika</option>
+                        <option value="bangsal">Pelabuhan Bangsal</option>
+                        <option value="lembar">Pelabuhan Lembar</option>
+                    </select>
+                </label>
+                <p class="susun-total" th:attr="data-titik=${w.titik}"><b data-km th:text="${jarak.km('bandara', w.titik)}">0</b> km, <span data-lama th:text="${jarak.lama(jarak.menit('bandara', w.titik))}">1 jam</span><th:block th:if="${w.kapal > 0}" th:text="' + kapal ' + ${w.kapal} + ' menit'"></th:block></p>
+                <p class="susun-kata">Waktunya perkiraan tanpa macet. Musim libur dan hari pasar bisa lebih lama.</p>
+            </div>
+            <div class="peta" data-peta="satu" th:attr="data-tujuan=${w.pin}">
+                <div class="peta-dalam">
+                    <img class="peta-dasar" th:src="@{/peta/lombok.webp}" width="1600" height="1393" alt="Peta relief Pulau Lombok" loading="lazy" decoding="async">
+                    <svg class="peta-rute" viewBox="0 0 1600 1393" aria-hidden="true"></svg>
+                    <span class="pin pilih" th:attr="data-pin=${w.pin},data-nama=${w.pendek}" th:text="${w.pendek}">Pin</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="wadah bagian" th:if="${!paketLewat.isEmpty()}">
+        <h2 class="detail-bagian-judul">Paket yang mampir ke sini</h2>
+        <div class="paket-kotak">
+            <th:block th:each="p : ${paketLewat}"><article th:replace="~{bagian :: kartu-paket(${p})}"></article></th:block>
+        </div>
+    </section>
+
+    <section class="wadah bagian" th:if="${!sekitar.isEmpty()}">
+        <h2 class="detail-bagian-judul">Searah dengan ini</h2>
+        <div class="kartu-kotak">
+            <th:block th:each="s : ${sekitar}"><article th:replace="~{bagian :: kartu(${s}, true)}"></article></th:block>
+        </div>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.wisata(w.nama)})}"></div>
+<script type="application/json" id="matriks" th:utext="${jarak.matriksJson()}"></script>
+<script type="module" th:src="@{/js/peta.js(v=1)}"></script>
+</body>
+</html>

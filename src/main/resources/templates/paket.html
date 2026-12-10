@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${'Paket trip Lombok, ' + tour.nama}, 'Paket trip Lombok satu hari sampai tiga hari, lengkap dengan jam dan rutenya.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main class="wadah bagian halaman">
+    <div class="judul-baris">
+        <h1>Paket trip</h1>
+        <p>Semua jalan pribadi, tidak digabung dengan rombongan lain. Jam dan tempatnya bisa diubah.</p>
+    </div>
+    <div class="paket-kotak">
+        <th:block th:each="p : ${paket}"><article th:replace="~{bagian :: kartu-paket(${p})}"></article></th:block>
+    </div>
+    <p class="lanjut">Tidak ada yang pas? <a th:href="@{/} + '#rencana'">Susun sendiri di peta</a> lalu kirim ke kami.</p>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.umum()})}"></div>
+</body>
+</html>

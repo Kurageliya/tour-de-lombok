@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${'Kontak, ' + tour.nama}, 'Hubungi lewat WhatsApp untuk tanya trip, jemputan, dan harga.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
+
+<main class="wadah bagian halaman">
+    <div class="judul-baris">
+        <h1>Tanya dulu juga boleh</h1>
+        <p>Isi yang kamu tahu saja. Pesannya terbuka di WhatsApp dan masih bisa diedit sebelum dikirim.</p>
+    </div>
+
+    <!-- Kiri: isian. Kanan: pratinjau pesan WhatsApp yang berubah selagi diisi, lalu apa yang terjadi sesudahnya. -->
+    <form class="kontak" data-kontak>
+        <div class="isian">
+            <label>Nama <input name="nama" autocomplete="given-name"></label>
+            <label>Mau apa
+                <select name="soal">
+                    <option value="">Belum tahu, mau tanya dulu</option>
+                    <option th:each="p : ${paket}" th:value="'Paket ' + ${p.nama}" th:text="'Paket: ' + ${p.nama}">Paket</option>
+                    <option value="Sewa mobil dan sopir saja">Sewa mobil dan sopir saja</option>
+                    <option value="Trekking Rinjani">Trekking Rinjani</option>
+                </select>
+            </label>
+            <div class="isian-dua">
+                <label>Tanggal <input type="date" name="tanggal"></label>
+                <label>Jumlah orang <input type="number" name="orang" min="1" max="60" inputmode="numeric"></label>
+            </div>
+            <label>Dijemput di <input name="jemput" placeholder="Nama hotel atau bandara"></label>
+            <label>Pesan <textarea name="pesan" rows="4" placeholder="Misalnya: bawa anak kecil, mau mampir ke Sade"></textarea></label>
+        </div>
+
+        <aside class="kontak-samping">
+            <div class="pratinjau">
+                <p class="pratinjau-judul"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg><span th:text="'Pesan ke ' + ${tour.nama}">Pesan ke Tour de Lombok</span></p>
+                <p class="pratinjau-isi" data-pratinjau aria-live="polite" th:text="'Halo ' + ${tour.nama} + '.'">Halo.</p>
+            </div>
+            <ol class="kontak-langkah">
+                <li>Tekan tombol di bawah, WhatsApp terbuka dengan pesan ini.</li>
+                <li>Kirim seperti chat biasa. Masih bisa diubah dulu.</li>
+                <li>Kami balas dengan rute dan harganya.</li>
+            </ol>
+            <dl class="kontak-info" th:if="${tour.adaWa() or !#strings.isEmpty(tour.email) or !#strings.isEmpty(tour.instagram) or !#strings.isEmpty(tour.jamBalas)}">
+                <div th:if="${tour.adaWa()}"><dt>WhatsApp</dt><dd><a th:href="${wa.umum()}" th:text="${tour.waTampil()}">0812</a></dd></div>
+                <div th:if="${!#strings.isEmpty(tour.email)}"><dt>Email</dt><dd><a th:href="'mailto:' + ${tour.email}" th:text="${tour.email}">email</a></dd></div>
+                <div th:if="${!#strings.isEmpty(tour.instagram)}"><dt>Instagram</dt><dd><a th:href="'https://instagram.com/' + ${tour.instagram}" th:text="'@' + ${tour.instagram}">ig</a></dd></div>
+                <div th:if="${!#strings.isEmpty(tour.jamBalas)}"><dt>Balas chat</dt><dd th:text="${tour.jamBalas}">jam</dd></div>
+            </dl>
+        </aside>
+
+        <button class="tombol hijau kontak-kirim" type="submit"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Buka di WhatsApp</button>
+    </form>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+</body>
+</html>

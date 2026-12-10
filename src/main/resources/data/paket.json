@@ -1,0 +1,136 @@
+[
+  {
+    "slug": "pantai-selatan", "nama": "Sehari di pantai selatan", "lama": "1 hari",
+    "cocok": "Baru pertama ke Lombok, atau cuma punya satu hari",
+    "ringkas": "Kampung Sasak pagi-pagi, dua pantai di siang hari, sunset di Bukit Merese.",
+    "harga": null,
+    "foto": { "file": "aan-1", "alt": "Teluk Tanjung Aan dari Bukit Merese", "fokus": "50% 60%" },
+    "hari": [
+      { "judul": "Hari itu juga", "singgah": [
+        { "jam": "08.00", "nama": "Jemput", "titik": "mataram", "wisata": null, "teks": "Di hotel sekitar Mataram atau Senggigi. Dari bandara juga bisa." },
+        { "jam": "09.00", "nama": "Sukarara", "titik": "sukarara", "wisata": "desa-sukarara", "teks": "Lihat dan coba menenun." },
+        { "jam": "10.30", "nama": "Desa Sade", "titik": "sade", "wisata": "desa-sade", "teks": "Keliling kampung dengan pemandu warga." },
+        { "jam": "12.00", "nama": "Makan siang", "titik": "kuta", "wisata": null, "teks": "Di Kuta, pilih sendiri warungnya." },
+        { "jam": "13.30", "nama": "Selong Belanak", "titik": "selong", "wisata": "selong-belanak", "teks": "Belajar selancar atau duduk saja." },
+        { "jam": "16.00", "nama": "Pantai Mawun", "titik": "mawun", "wisata": "pantai-mawun", "teks": "Mampir sebentar di jalan balik." },
+        { "jam": "17.00", "nama": "Bukit Merese", "titik": "aan", "wisata": "tanjung-aan", "teks": "Naik 15 menit, tunggu matahari turun." },
+        { "jam": "20.00", "nama": "Antar pulang", "titik": "mataram", "wisata": null, "teks": "Sampai hotel." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir", "BBM dan parkir", "Pemandu"],
+    "belum": ["Tiket masuk", "Makan", "Sewa papan selancar"]
+  },
+  {
+    "slug": "tiga-gili", "nama": "Tiga Gili dalam sehari", "lama": "1 hari",
+    "cocok": "Yang mau snorkeling tanpa harus menginap di pulau",
+    "ringkas": "Kapal sewa ke Meno, Air, dan Trawangan. Pulangnya sunset di Malimbu.",
+    "harga": null,
+    "foto": { "file": "meno-1", "alt": "Patung Nest di dasar laut Gili Meno", "fokus": "50% 55%" },
+    "hari": [
+      { "judul": "Hari itu juga", "singgah": [
+        { "jam": "07.30", "nama": "Jemput", "titik": "senggigi", "wisata": null, "teks": "Di hotel sekitar Senggigi. Dari Mataram setengah jam lebih awal." },
+        { "jam": "08.30", "nama": "Pelabuhan Bangsal", "titik": "bangsal", "wisata": null, "teks": "Naik kapal, pakai pelampung." },
+        { "jam": "09.00", "nama": "Gili Meno", "titik": "meno", "wisata": "gili-meno", "teks": "Snorkeling di patung Nest sebelum ramai." },
+        { "jam": "11.30", "nama": "Gili Air", "titik": "giliair", "wisata": "gili-air", "teks": "Makan siang dan jalan di kampung." },
+        { "jam": "14.00", "nama": "Gili Trawangan", "titik": "gilit", "wisata": "gili-trawangan", "teks": "Cari penyu, atau sewa sepeda." },
+        { "jam": "16.30", "nama": "Kembali ke Bangsal", "titik": "bangsal", "wisata": null, "teks": "Menyeberang 30 menit." },
+        { "jam": "17.30", "nama": "Bukit Malimbu", "titik": "senggigi", "wisata": "senggigi", "teks": "Sunset di jalan pulang." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir", "Kapal sewa dan pelampung", "Alat snorkeling", "Pemandu"],
+    "belum": ["Makan siang", "Sewa sepeda", "Tiket masuk pulau"]
+  },
+  {
+    "slug": "air-terjun-utara", "nama": "Air terjun Senaru", "lama": "1 hari",
+    "cocok": "Yang suka jalan kaki dan tidak takut basah",
+    "ringkas": "Menyusuri jalan pantai barat, lalu masuk hutan ke Sendang Gile dan Tiu Kelep.",
+    "harga": null,
+    "foto": { "file": "senaru-1", "alt": "Air terjun Tiu Kelep", "fokus": null },
+    "hari": [
+      { "judul": "Hari itu juga", "singgah": [
+        { "jam": "07.30", "nama": "Jemput", "titik": "mataram", "wisata": null, "teks": "Di hotel sekitar Mataram atau Senggigi." },
+        { "jam": "08.15", "nama": "Bukit Malimbu", "titik": "senggigi", "wisata": "senggigi", "teks": "Berhenti sebentar, tiga Gili kelihatan dari sini." },
+        { "jam": "10.30", "nama": "Sendang Gile", "titik": "senaru", "wisata": "sendang-gile-tiu-kelep", "teks": "Turun tangga 15 menit." },
+        { "jam": "11.30", "nama": "Tiu Kelep", "titik": "senaru", "wisata": "sendang-gile-tiu-kelep", "teks": "Lewat hutan dan menyeberang sungai." },
+        { "jam": "13.30", "nama": "Makan siang", "titik": "senaru", "wisata": null, "teks": "Di Senaru, menghadap lembah." },
+        { "jam": "17.30", "nama": "Antar pulang", "titik": "mataram", "wisata": null, "teks": "Sampai hotel." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir", "BBM dan parkir", "Pemandu"],
+    "belum": ["Pemandu setempat di Senaru", "Tiket masuk", "Makan"]
+  },
+  {
+    "slug": "gili-sekotong", "nama": "Gili sepi di Sekotong", "lama": "1 hari",
+    "cocok": "Keluarga dengan anak, atau yang menghindari keramaian",
+    "ringkas": "Nanggu, Kedis, dan Sudak. Snorkeling di air dangkal dan ikan bakar di pulau.",
+    "harga": null,
+    "foto": { "file": "nanggu-1", "alt": "Perahu cadik di Gili Nanggu", "fokus": "50% 60%" },
+    "hari": [
+      { "judul": "Hari itu juga", "singgah": [
+        { "jam": "08.00", "nama": "Jemput", "titik": "mataram", "wisata": null, "teks": "Di hotel sekitar Mataram. Dari bandara juga dekat." },
+        { "jam": "09.15", "nama": "Pelabuhan Tawun", "titik": "tawun", "wisata": null, "teks": "Naik perahu cadik." },
+        { "jam": "09.45", "nama": "Gili Nanggu", "titik": "nanggu", "wisata": "gili-nanggu", "teks": "Snorkeling, ikannya dekat pantai." },
+        { "jam": "12.00", "nama": "Gili Kedis", "titik": "nanggu", "wisata": "gili-nanggu", "teks": "Pulau sekecil lapangan, buat foto." },
+        { "jam": "13.00", "nama": "Gili Sudak", "titik": "nanggu", "wisata": "gili-nanggu", "teks": "Makan siang ikan bakar." },
+        { "jam": "15.30", "nama": "Kembali ke Tawun", "titik": "tawun", "wisata": null, "teks": "Bilas dan ganti baju." },
+        { "jam": "17.00", "nama": "Antar pulang", "titik": "mataram", "wisata": null, "teks": "Sampai hotel." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir", "Perahu dan pelampung", "Alat snorkeling", "Pemandu"],
+    "belum": ["Makan siang", "Tiket masuk pulau"]
+  },
+  {
+    "slug": "sembalun-menginap", "nama": "Menginap di Sembalun", "lama": "2 hari 1 malam",
+    "cocok": "Mau lihat Rinjani dari dekat tanpa mendaki puncaknya",
+    "ringkas": "Air terjun di jalan berangkat, tidur di lembah, matahari terbit dari bukit.",
+    "harga": null,
+    "foto": { "file": "sembalun-1", "alt": "Lembah Sembalun saat matahari terbit", "fokus": null },
+    "hari": [
+      { "judul": "Hari pertama", "singgah": [
+        { "jam": "08.00", "nama": "Jemput", "titik": "mataram", "wisata": null, "teks": "Di hotel sekitar Mataram atau Senggigi." },
+        { "jam": "09.30", "nama": "Benang Kelambu", "titik": "benang", "wisata": "benang-kelambu", "teks": "Jalan kaki ke dua air terjun." },
+        { "jam": "15.30", "nama": "Bukit Selong", "titik": "sembalun", "wisata": "sembalun", "teks": "Naik tangga 15 menit, lihat kebun dari atas." },
+        { "jam": "18.00", "nama": "Menginap", "titik": "sembalun", "wisata": null, "teks": "Homestay di Sembalun. Bawa jaket." }
+      ] },
+      { "judul": "Hari kedua", "singgah": [
+        { "jam": "03.30", "nama": "Bukit Pergasingan", "titik": "sembalun", "wisata": "sembalun", "teks": "Jalan malam dua sampai tiga jam, matahari terbit di atas." },
+        { "jam": "11.00", "nama": "Kebun stroberi", "titik": "sembalun", "wisata": null, "teks": "Kalau lagi musim." },
+        { "jam": "14.00", "nama": "Sendang Gile", "titik": "senaru", "wisata": "sendang-gile-tiu-kelep", "teks": "Yang masih kuat boleh lanjut ke Tiu Kelep." },
+        { "jam": "18.30", "nama": "Antar pulang", "titik": "senggigi", "wisata": null, "teks": "Lewat jalan pantai utara." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir", "BBM dan parkir", "Pemandu", "Homestay 1 malam"],
+    "belum": ["Pemandu setempat di bukit", "Tiket masuk", "Makan"]
+  },
+  {
+    "slug": "keliling-lombok", "nama": "Keliling Lombok", "lama": "3 hari 2 malam",
+    "cocok": "Datang dari luar pulau dan mau lihat semuanya",
+    "ringkas": "Selatan, tiga Gili, lalu Mataram. Dijemput dan diantar ke bandara.",
+    "harga": null,
+    "foto": { "file": "jalan-bayan", "alt": "Jalan raya dengan Gunung Rinjani di kejauhan", "fokus": null },
+    "hari": [
+      { "judul": "Hari pertama, selatan", "singgah": [
+        { "jam": "09.00", "nama": "Jemput di bandara", "titik": "bandara", "wisata": null, "teks": "Jam bisa ikut jadwal pesawat." },
+        { "jam": "09.45", "nama": "Desa Sade", "titik": "sade", "wisata": "desa-sade", "teks": "Keliling kampung Sasak." },
+        { "jam": "11.30", "nama": "Kuta Mandalika", "titik": "kuta", "wisata": "kuta-mandalika", "teks": "Makan siang dan Bukit Seger." },
+        { "jam": "16.30", "nama": "Bukit Merese", "titik": "aan", "wisata": "tanjung-aan", "teks": "Sunset." },
+        { "jam": "20.00", "nama": "Menginap di Senggigi", "titik": "senggigi", "wisata": null, "teks": "Hotel sesuai anggaran." }
+      ] },
+      { "judul": "Hari kedua, tiga Gili", "singgah": [
+        { "jam": "08.00", "nama": "Pelabuhan Bangsal", "titik": "bangsal", "wisata": null, "teks": "Naik kapal sewa." },
+        { "jam": "08.45", "nama": "Gili Meno", "titik": "meno", "wisata": "gili-meno", "teks": "Snorkeling di Nest." },
+        { "jam": "11.30", "nama": "Gili Air", "titik": "giliair", "wisata": "gili-air", "teks": "Makan siang." },
+        { "jam": "14.00", "nama": "Gili Trawangan", "titik": "gilit", "wisata": "gili-trawangan", "teks": "Penyu dan sepeda." },
+        { "jam": "18.00", "nama": "Menginap di Senggigi", "titik": "senggigi", "wisata": null, "teks": "Lewat Malimbu." }
+      ] },
+      { "judul": "Hari ketiga, kota dan pulang", "singgah": [
+        { "jam": "08.30", "nama": "Islamic Center", "titik": "mataram", "wisata": "mataram-narmada-lingsar", "teks": "Naik menara." },
+        { "jam": "10.00", "nama": "Taman Narmada", "titik": "narmada", "wisata": "mataram-narmada-lingsar", "teks": "Sekalian Pura Lingsar." },
+        { "jam": "12.30", "nama": "Makan dan oleh-oleh", "titik": "mataram", "wisata": null, "teks": "Ayam taliwang, lalu Cakranegara atau Sekarbela." },
+        { "jam": "15.30", "nama": "Antar ke bandara", "titik": "bandara", "wisata": null, "teks": "Sampai dua jam sebelum terbang." }
+      ] }
+    ],
+    "termasuk": ["Mobil dan sopir 3 hari", "Kapal sewa hari kedua", "Alat snorkeling", "Pemandu", "Jemput dan antar bandara"],
+    "belum": ["Hotel", "Makan", "Tiket masuk", "Tiket pesawat"]
+  }
+]

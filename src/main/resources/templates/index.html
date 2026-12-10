@@ -1,67 +1,171 @@
 <!DOCTYPE html>
-<html lang="en" xmlns:th="http://www.thymeleaf.org">
-<head>
-    <meta charset="UTF-8">
-    <title>Tour de Lombok - Explore Paradise</title>
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-    <link rel="stylesheet" href="/css/index.css">
+<html lang="id" xmlns:th="http://www.thymeleaf.org">
+<head th:replace="~{bagian :: kepala(${tour.nama + ', pemandu wisata Lombok'}, 'Pemandu wisata di Lombok. Lihat tempat wisata, jarak aslinya, susun rute sendiri di peta, lalu kirim lewat WhatsApp.')}"></head>
+<body th:attr="data-dasar=@{/},data-wa=${wa.dasar()},data-nama=${tour.nama}">
+<header th:replace="~{bagian :: atas}"></header>
 
-</head>
-<body>
-<nav class="navbar navbar-expand-lg navbar-dark bg-primary shadow-sm">
-    <div class="container">
-        <a class="navbar-brand" href="#">Tour de Lombok</a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-            <span class="navbar-toggler-icon"></span>
-        </button>
-        <div class="collapse navbar-collapse" id="navbarNav">
-            <ul class="navbar-nav ms-auto">
-                <li class="nav-item"><a class="nav-link active" href="/home">Home</a></li>
-                <li class="nav-item"><a class="nav-link" href="/destination/tour">Destinations</a></li>
-                <li class="nav-item"><a class="nav-link" href="/contact">Contact</a></li>
-            </ul>
-        </div>
-    </div>
-</nav>
-
-<section class="hero-section">
-    <div class="container">
-        <div id="lombokCarousel" class="carousel slide carousel-fade mb-4" data-bs-ride="carousel">
-            <div class="carousel-inner">
-                <div class="carousel-item active">
-                    <img src="/lombok1.jpg" class="d-block w-100 rounded" alt="lombok1">
-                </div>
-                <div class="carousel-item">
-                    <img src="/lombok2.jpg" class="d-block w-100 rounded" alt="lombok2">
-                </div>
-                <div class="carousel-item">
-                    <img src="/lombok3.jpg" class="d-block w-100 rounded" alt="lombok3">
+<main>
+    <!-- Papan jalan. Kelas "js" (dipasang di <head>) menyalakan gerak pembuka; tanpa JS papan langsung tampil lengkap. -->
+    <section class="hv">
+        <img class="hv-foto" th:src="@{/foto/jalan-bayan-1600.webp}" th:srcset="@{/foto/jalan-bayan-800.webp} + ' 800w, ' + @{/foto/jalan-bayan-1600.webp} + ' 1600w, ' + @{/foto/jalan-bayan-2400.webp} + ' 2400w'" sizes="100vw"
+             alt="Jalan raya di Bayan, Lombok Utara, dengan pohon kelapa dan Gunung Rinjani di ujungnya" fetchpriority="high">
+        <p class="hv-ket">Jalan raya Bayan, Lombok Utara. Rinjani di ujungnya.</p>
+        <div class="wadah hv-isi">
+            <div class="hv-kiri">
+                <h1>Mau ke mana di Lombok?</h1>
+                <p class="hv-kata">Lihat tempat wisata dan jarak aslinya lewat jalan, susun rute sendiri di peta, lalu kirim ke kami lewat WhatsApp.</p>
+                <div class="hv-aksi">
+                    <a class="hv-wa" th:href="${wa.umum()}" target="_blank" rel="noopener"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Tanya lewat WhatsApp</a>
+                    <a class="hv-link" href="#rencana">Susun rute di peta</a>
                 </div>
             </div>
-            <button class="carousel-control-prev" type="button" data-bs-target="#lombokCarousel" data-bs-slide="prev">
-                <span class="carousel-control-prev-icon"></span>
-            </button>
-            <button class="carousel-control-next" type="button" data-bs-target="#lombokCarousel" data-bs-slide="next">
-                <span class="carousel-control-next-icon"></span>
-            </button>
+            <div class="hv-rambu">
+                <span class="hv-tiang" aria-hidden="true"></span>
+                <div class="hv-papan">
+                    <div class="hv-papan-dalam">
+                        <h2>Jarak lewat jalan</h2>
+                        <label class="hv-asal">dari
+                            <select data-asal aria-label="Jarak dari">
+                                <option value="bandara">Bandara Lombok</option>
+                                <option value="mataram">Mataram</option>
+                                <option value="senggigi">Senggigi</option>
+                                <option value="kuta">Kuta Mandalika</option>
+                                <option value="bangsal">Pelabuhan Bangsal</option>
+                                <option value="lembar">Pelabuhan Lembar</option>
+                            </select>
+                        </label>
+                        <ul>
+                            <li th:each="w : ${papan}">
+                                <a th:href="@{/wisata/{s}(s=${w.slug})}" th:attr="data-titik=${w.titik}">
+                                    <svg class="plat-panah" aria-hidden="true"><use th:href="@{/rambu.svg#panah}"/></svg>
+                                    <span class="hv-nama" th:text="${w.pendek}">Tempat</span>
+                                    <span class="hv-km"><b data-km data-odo th:text="${jarak.km('bandara', w.titik)}">0</b> <small>km</small></span>
+                                </a>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
         </div>
-
-        <h1>Welcome to Tour de Lombok</h1>
-        <p>Experience the beauty, culture, and adventure of Lombok through curated destinations and authentic souvenirs.</p>
-        <a href="/destination/tour" class="btn btn-glow">Explore Destinations</a>
+    </section>
+    <div class="hv-hp">
+        <p>Lihat tempat wisata dan jarak aslinya lewat jalan, susun rute sendiri di peta, lalu kirim ke kami lewat WhatsApp.</p>
+        <a class="hv-link" href="#rencana">Susun rute di peta</a>
     </div>
-</section>
 
-<footer class="custom-footer">
-    &copy; 2025 Tour de Lombok. All rights reserved.
-</footer>
+    <!-- Wisata -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Wisata di Lombok</h2>
+            <p>Pilih yang kamu suka. Papan di tiap foto menunjukkan jarak lewat jalan dari <span data-nama-asal>Bandara Lombok</span>; ganti titik berangkatnya di papan atas.</p>
+        </div>
+        <!-- Tombol jenis. Tanpa JS disembunyikan, yang tampil cukup sembilan pilihan. -->
+        <div th:replace="~{bagian :: pilih-jenis('Pilihan kami', null)}"></div>
+        <div class="kartu-kotak">
+            <th:block th:each="w : ${kartu}"><article th:replace="~{bagian :: kartu(${w}, ${unggulan.contains(w.slug)})}"></article></th:block>
+        </div>
+        <p class="lanjut"><a th:href="@{/wisata}" th:text="'Lihat semua ' + ${wisata.size()} + ' tempat'">Lihat semua</a></p>
+    </section>
 
-<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-<script>
-    document.addEventListener("DOMContentLoaded", () => {
-        console.log("Index page loaded successfully");
-    });
-</script>
+    <!-- Peta rencana -->
+    <div class="pantai" aria-hidden="true"></div>
+    <section id="rencana" class="laut">
+        <div class="wadah laut-isi">
+            <div class="susun">
+                <h2>Susun rutemu</h2>
+                <p class="susun-kata" data-kata>Pilih tempat di peta. Mobilnya jalan lewat jalan yang sebenarnya, jadi kelihatan mana yang searah dan mana yang bikin capek di mobil.</p>
+                <ol class="susun-daftar" data-daftar></ol>
+                <p class="susun-total" data-total hidden></p>
+                <p class="susun-saran" data-saran hidden></p>
+                <div class="susun-alat">
+                    <button type="button" data-rapikan hidden>Rapikan urutan</button>
+                    <button type="button" data-kosongkan hidden>Kosongkan</button>
+                </div>
+                <form class="susun-kirim" data-kirim>
+                    <label>Dijemput di
+                        <select data-asal name="asal">
+                            <option value="bandara">Bandara Lombok</option>
+                            <option value="mataram">Mataram</option>
+                            <option value="senggigi">Senggigi</option>
+                            <option value="kuta">Kuta Mandalika</option>
+                            <option value="bangsal">Pelabuhan Bangsal</option>
+                            <option value="lembar">Pelabuhan Lembar</option>
+                        </select>
+                    </label>
+                    <label>Tanggal <input type="date" name="tanggal"></label>
+                    <label>Orang <input type="number" name="orang" min="1" max="60" value="2" inputmode="numeric"></label>
+                    <button class="tombol hijau" type="submit"><svg aria-hidden="true"><use th:href="@{/rambu.svg#wa}"/></svg>Kirim rute ke WhatsApp</button>
+                </form>
+            </div>
+            <div class="peta" data-peta="susun">
+                <div class="peta-dalam">
+                    <img class="peta-dasar" th:src="@{/peta/lombok.webp}" width="1600" height="1393" alt="Peta relief Pulau Lombok dengan jalan utamanya" loading="lazy" decoding="async">
+                    <svg class="peta-rute" viewBox="0 0 1600 1393" aria-hidden="true"></svg>
+                    <button th:each="w : ${wisata}" type="button" class="pin" th:attr="data-slug=${w.slug},data-titik=${w.titik},data-pin=${w.pin},data-nama=${w.pendek},data-kapal=${w.kapal}" th:text="${w.pendek}">Pin</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Paket -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Paket yang sudah jadi</h2>
+            <p>Jamnya bisa digeser dan tempatnya bisa ditukar. Anggap ini titik awal obrolan.</p>
+        </div>
+        <div class="papan-jadwal">
+            <th:block th:each="p : ${paket}"><a th:replace="~{bagian :: baris-paket(${p})}"></a></th:block>
+        </div>
+    </section>
+
+    <!-- Kalender -->
+    <section class="kalender">
+        <div class="wadah">
+            <div class="judul-baris">
+                <h2>Kapan enaknya ke sana</h2>
+                <p>Mobil parkir di bulan ini. Tanggal acara tiap tahun geser, kami kabari yang pasti.</p>
+            </div>
+            <div class="kal-gulir">
+                <div class="kal" data-kalender>
+                    <div class="kal-bulan" aria-hidden="true"><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>Mei</span><span>Jun</span><span>Jul</span><span>Agu</span><span>Sep</span><span>Okt</span><span>Nov</span><span>Des</span></div>
+                    <div class="kal-jalan" aria-hidden="true"><svg class="kal-mobil"><use th:href="@{/rambu.svg#mobil}"/></svg></div>
+                    <div class="kal-baris"><b>Musim kering</b><i style="--a:5;--b:10">Mei sampai Oktober, langit paling bersih</i></div>
+                    <div class="kal-baris"><b>Rinjani dibuka</b><i style="--a:4;--b:12">Biasanya April sampai Desember</i></div>
+                    <div class="kal-baris"><b>Bau Nyale</b><i style="--a:2;--b:3">Feb, Mar</i></div>
+                    <div class="kal-baris"><b>MotoGP Mandalika</b><i style="--a:9;--b:10">Sep, Okt</i></div>
+                    <div class="kal-baris"><b>Perang Topat Lingsar</b><i style="--a:11;--b:12">Nov, Des</i></div>
+                    <div class="kal-baris"><b>Air terjun paling deras</b><i style="--a:1;--b:3">Januari sampai Maret</i></div>
+                </div>
+            </div>
+            <div class="kal-foto">
+                <!-- Tiap foto = satu baris kalender di atas, dengan bulannya. -->
+                <figure><img th:src="@{/foto/budaya-3-800.webp}" alt="Orang menangkap nyale di pantai saat subuh" loading="lazy"><figcaption><b>Feb, Mar</b> Bau Nyale: warga turun ke laut mencari nyale sebelum matahari terbit.</figcaption></figure>
+                <figure><img th:src="@{/foto/kuta-2-800.webp}" alt="Tikungan 10 Sirkuit Mandalika dengan bukit dan laut di belakangnya" loading="lazy"><figcaption><b>Sep, Okt</b> MotoGP Mandalika: hotel di Kuta penuh, pesan jauh-jauh hari.</figcaption></figure>
+                <figure><img th:src="@{/foto/senaru-1-800.webp}" alt="Air terjun Tiu Kelep di tengah hutan Senaru" loading="lazy"><figcaption><b>Jan sampai Mar</b> Air terjun paling deras, tapi jalan setapaknya licin.</figcaption></figure>
+            </div>
+        </div>
+    </section>
+
+    <!-- Rambu -->
+    <section class="wadah bagian">
+        <div class="judul-baris">
+            <h2>Rambu sebelum berangkat</h2>
+            <p>Hal kecil yang sering bikin repot kalau baru tahu di lokasi.</p>
+        </div>
+        <ul class="rambu-daftar">
+            <li><span th:replace="~{bagian :: rambu('awas', 'longsor')}"></span><p><b>Rinjani bisa tutup mendadak.</b> Cek status jalur sebelum beli tiket pesawat.</p></li>
+            <li><span th:replace="~{bagian :: rambu('awas', 'tanjakan')}"></span><p><b>Ke Sembalun jalannya menanjak.</b> Siapkan obat mabuk dan jaket.</p></li>
+            <li><span th:replace="~{bagian :: rambu('jangan', 'sentuh')}"></span><p><b>Jangan sentuh penyu dan karang.</b> Berlaku di semua Gili.</p></li>
+            <li><span th:replace="~{bagian :: rambu('jangan', 'sampah')}"></span><p><b>Sampah dibawa pulang.</b> Di pulau kecil tidak ada tempat membuangnya.</p></li>
+            <li><span th:replace="~{bagian :: rambu('wajib', 'pakaian')}"></span><p><b>Baju sopan di kampung dan tempat ibadah.</b> Lutut dan bahu tertutup.</p></li>
+            <li><span th:replace="~{bagian :: rambu('wajib', 'uang')}"></span><p><b>Bawa uang tunai.</b> Parkir, toilet, dan warung kecil jarang terima kartu.</p></li>
+        </ul>
+    </section>
+</main>
+
+<footer th:replace="~{bagian :: kaki}"></footer>
+<div th:replace="~{bagian :: bawah(${wa.umum()})}"></div>
+<script type="application/json" id="matriks" th:utext="${jarak.matriksJson()}"></script>
+<script type="module" th:src="@{/js/peta.js(v=1)}"></script>
 </body>
 </html>
